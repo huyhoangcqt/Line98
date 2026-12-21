@@ -28,7 +28,6 @@ namespace Line98.Presentation
         private Text _undoCountText;
         private Button _undoButton;
         private CanvasGroup _undoGroup;
-        private Image _soundIcon;
         private Popup _popup;
 
         private int _score;
@@ -38,7 +37,7 @@ namespace Line98.Presentation
 
         public event Action RestartClicked;
         public event Action UndoClicked;
-        public event Action SoundClicked;
+        public event Action SettingsClicked;
 
         public static GameHud Create(Canvas canvas, UiTheme theme)
         {
@@ -72,11 +71,6 @@ namespace Line98.Presentation
             _undoCountText.text = undosLeft.ToString();
             _undoButton.interactable = canUndo;
             _undoGroup.alpha = canUndo ? 1f : 0.45f;
-        }
-
-        public void SetSoundOn(bool isOn)
-        {
-            _soundIcon.sprite = isOn ? _ui.Theme.SoundOnIcon : _ui.Theme.SoundOffIcon;
         }
 
         public void ShowRecordBroken()
@@ -150,9 +144,8 @@ namespace Line98.Presentation
             Button restart = CreateIconButton("RestartButton", 72f, 268f, theme.RestartIcon, "Ván mới");
             restart.onClick.AddListener(AskRestart);
 
-            Button sound = CreateIconButton("SoundButton", 285f, 122f, theme.SoundOnIcon, null);
-            sound.onClick.AddListener(() => SoundClicked?.Invoke());
-            _soundIcon = sound.transform.GetChild(0).GetComponent<Image>();
+            Button settings = CreateIconButton("SettingsButton", 285f, 122f, theme.SettingsIcon, null);
+            settings.onClick.AddListener(() => SettingsClicked?.Invoke());
         }
 
         private Button CreateIconButton(string name, float x, float width, Sprite icon, string label)

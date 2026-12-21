@@ -14,23 +14,43 @@ public class SoundController : Singleton<SoundController>, IGameAudio
     [SerializeField] private AudioClip undoClip;
     [SerializeField] private AudioClip buttonClip;
 
-    private const string MutedKey = "Line98.Muted";
+    private const float PreviewInterval = 0.15f;
 
     private AudioSource source;
-
-    public bool IsMuted => source.mute;
+    private IVolumeSetting volume;
+    private float lastPreviewTime;
 
     protected override void Awake(){
         base.Awake();
         source = gameObject.AddComponent<AudioSource>();
         source.playOnAwake = false;
-        source.mute = PlayerPrefs.GetInt(MutedKey, 0) == 1;
     }
 
-    public void ToggleMute(){
-        source.mute = !source.mute;
-        PlayerPrefs.SetInt(MutedKey, source.mute ? 1 : 0);
-        PlayerPrefs.Save();
+    /// <summary>Follows a volume setting from now on.</summary>
+    public void Bind(IVolumeSetting setting){
+        Unbind();
+        volume = setting;
+        volume.Changed += OnVolumeChanged;
+        source.volume = volume.Level;
+    }
+
+    private void OnDestroy(){
+        Unbind();
+    }
+
+    private void Unbind(){
+        if (volume != null)
+            volume.Changed -= OnVolumeChanged;
+    }
+
+    private void OnVolumeChanged(){
+        source.volume = volume.Level;
+
+        // Lets the player hear the new level, without a burst of clicks while dragging.
+        if (Time.unscaledTime - lastPreviewTime >= PreviewInterval){
+            lastPreviewTime = Time.unscaledTime;
+            PlaySelectedBallSound();
+        }
     }
 
     public void PlaySelectedBallSound(){

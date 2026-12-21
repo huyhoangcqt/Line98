@@ -1,4 +1,6 @@
-﻿using Line98.Core;
+﻿using System;
+using System.Collections.Generic;
+using Line98.Core;
 using Line98.Presentation;
 using Line98.Services;
 using UnityEngine;
@@ -17,6 +19,7 @@ namespace Line98.Bootstrap
         [SerializeField] private GameConfig config = new GameConfig();
         [SerializeField] private Canvas uiCanvas;
         [SerializeField] private UiTheme theme;
+        [SerializeField] private MusicPlayer musicPlayer;
 
         [Tooltip("Optional. Shows floating text when a line is cleared.")]
         [SerializeField] private ClearFeedback clearFeedback;
@@ -26,6 +29,8 @@ namespace Line98.Bootstrap
         private IBoardInput _input;
         private IGameHud _hud;
         private SoundController _sound;
+        private AudioPreferences _audioPreferences;
+        private SettingsPopup _settings;
 
         [RuntimeInitializeOnLoadMethod(RuntimeInitializeLoadType.AfterSceneLoad)]
         private static void CreateIfMissing()
@@ -51,8 +56,11 @@ namespace Line98.Bootstrap
 
             board.Initialize(buttons);
             _input = buttons;
-            _hud = GameHud.Create(canvas, theme != null ? theme : ScriptableObject.CreateInstance<UiTheme>());
-            _sound = SoundController.instance;
+            if (theme == null)
+                theme = ScriptableObject.CreateInstance<UiTheme>();
+
+            _hud = GameHud.Create(canvas, theme);
+            SetUpAudio(canvas);
             _session = config.CreateSession(board.ColorCount, new PlayerPrefsHighScoreRepository());
 
             _presenter = gameObject.AddComponent<GamePresenter>();
@@ -61,8 +69,7 @@ namespace Line98.Bootstrap
             _input.CellClicked += OnCellClicked;
             _hud.RestartClicked += OnRestartClicked;
             _hud.UndoClicked += OnUndoClicked;
-            _hud.SoundClicked += OnSoundClicked;
-            _hud.SetSoundOn(!_sound.IsMuted);
+            _hud.SettingsClicked += OnSettingsClicked;
 
             _session.StartNewGame();
         }
@@ -75,8 +82,10 @@ namespace Line98.Bootstrap
             {
                 _hud.RestartClicked -= OnRestartClicked;
                 _hud.UndoClicked -= OnUndoClicked;
-                _hud.SoundClicked -= OnSoundClicked;
+                _hud.SettingsClicked -= OnSettingsClicked;
             }
+            if (_settings != null)
+                _settings.Closed -= OnSettingsClosed;
         }
 
         private void OnCellClicked(GridPosition position)
@@ -91,11 +100,36 @@ namespace Line98.Bootstrap
                 _session.Undo();
         }
 
-        private void OnSoundClicked()
+        private void SetUpAudio(Canvas canvas)
         {
-            _sound.ToggleMute();
-            _hud.SetSoundOn(!_sound.IsMuted);
+            _audioPreferences = new AudioPreferences();
+
+            _sound = SoundController.instance;
+            _sound.Bind(_audioPreferences.Sound);
+
+            IReadOnlyList<string> trackTitles = Array.Empty<string>();
+            if (musicPlayer != null)
+            {
+                musicPlayer.Bind(_audioPreferences.Music, _audioPreferences.Track);
+                trackTitles = musicPlayer.TrackTitles;
+            }
+
+            // Created after the HUD, so it is drawn on top of it.
+            _settings = SettingsPopup.Create(new UiFactory(theme), canvas.transform,
+                _audioPreferences.Music, _audioPreferences.Sound, _audioPreferences.Track, trackTitles);
+            _settings.Closed += OnSettingsClosed;
+        }
+
+        private void OnSettingsClicked()
+        {
             _sound.PlayButtonSound();
+            _settings.Show();
+        }
+
+        private void OnSettingsClosed()
+        {
+            _sound.PlayButtonSound();
+            _audioPreferences.Save();
         }
 
         private void OnRestartClicked()

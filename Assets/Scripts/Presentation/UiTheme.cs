@@ -13,6 +13,10 @@ namespace Line98.Presentation
         [SerializeField] private Sprite restartIcon;
         [SerializeField] private Sprite soundOnIcon;
         [SerializeField] private Sprite soundOffIcon;
+        [SerializeField] private Sprite musicOnIcon;
+        [SerializeField] private Sprite musicOffIcon;
+        [SerializeField] private Sprite settingsIcon;
+        [SerializeField] private Sprite circle;
 
         [Header("Font")]
         [SerializeField] private Font font;
@@ -31,6 +35,10 @@ namespace Line98.Presentation
         public Sprite RestartIcon => restartIcon;
         public Sprite SoundOnIcon => soundOnIcon;
         public Sprite SoundOffIcon => soundOffIcon;
+        public Sprite MusicOnIcon => musicOnIcon;
+        public Sprite MusicOffIcon => musicOffIcon;
+        public Sprite SettingsIcon => settingsIcon;
+        public Sprite Circle => circle;
 
         public Font Font => font != null ? font : Resources.GetBuiltinResource<Font>("LegacyRuntime.ttf");
 

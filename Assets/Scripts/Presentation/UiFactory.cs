@@ -78,5 +78,47 @@ namespace Line98.Presentation
             button.targetGraphic = image;
             return button;
         }
+
+        public Button CreateTextButton(string name, Transform parent, Vector2 position, Vector2 size,
+            Color color, string content, int fontSize, Color textColor, out Text label)
+        {
+            Button button = CreateButton(name, parent, position, size, color);
+            // The button art has a darker lower edge, so its face is centered a little higher.
+            label = CreateText("Label", button.transform, new Vector2(0f, 5f), size,
+                content, fontSize, textColor);
+            return button;
+        }
+
+        /// <summary>Horizontal slider from 0 to 1.</summary>
+        public Slider CreateSlider(string name, Transform parent, Vector2 position, Vector2 size)
+        {
+            const float barHeight = 18f;
+            const float handleSize = 46f;
+
+            // Invisible, but makes the whole height of the slider easy to touch.
+            Image touchArea = CreateImage(name, parent, position, size, null, Color.clear);
+            touchArea.raycastTarget = true;
+
+            var barSize = new Vector2(size.x - handleSize, barHeight);
+            CreatePanel("Bar", touchArea.transform, Vector2.zero, barSize, Theme.CardColor);
+
+            RectTransform fillArea = CreateRect("FillArea", touchArea.transform, Vector2.zero, barSize);
+            Image fill = CreatePanel("Fill", fillArea, Vector2.zero, Vector2.zero, Theme.AccentColor);
+
+            RectTransform handleArea = CreateRect("HandleArea", touchArea.transform, Vector2.zero,
+                new Vector2(barSize.x, handleSize));
+            Image handle = CreateImage("Handle", handleArea, Vector2.zero, new Vector2(handleSize, 0f),
+                Theme.Circle, Color.white);
+            handle.raycastTarget = true;
+
+            var slider = touchArea.gameObject.AddComponent<Slider>();
+            slider.targetGraphic = handle;
+            slider.fillRect = fill.rectTransform;
+            slider.handleRect = handle.rectTransform;
+            slider.direction = Slider.Direction.LeftToRight;
+            slider.minValue = 0f;
+            slider.maxValue = 1f;
+            return slider;
+        }
     }
 }

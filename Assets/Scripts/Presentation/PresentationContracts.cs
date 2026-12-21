@@ -39,11 +39,10 @@ namespace Line98.Presentation
     {
         event Action RestartClicked;
         event Action UndoClicked;
-        event Action SoundClicked;
+        event Action SettingsClicked;
 
         void SetScore(int score, int bestScore);
         void SetUndo(int undosLeft, bool canUndo);
-        void SetSoundOn(bool isOn);
         void ShowRecordBroken();
         void ShowResult(GameResult result);
         void HideMessages();

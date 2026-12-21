@@ -3150,6 +3150,7 @@ Transform:
   - {fileID: 926041966}
   - {fileID: 2075477753}
   - {fileID: 1720980002}
+  - {fileID: 1720980012}
   m_Father: {fileID: 0}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
 --- !u!1 &790368778
@@ -9164,7 +9165,61 @@ MonoBehaviour:
     targetScore: 0
   uiCanvas: {fileID: 1411977668}
   theme: {fileID: 11400000, guid: 9f94ea29514255319448b4379f674c3c, type: 2}
+  musicPlayer: {fileID: 1720980013}
   clearFeedback: {fileID: 0}
+--- !u!1 &1720980011
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 1720980012}
+  - component: {fileID: 1720980013}
+  m_Layer: 0
+  m_Name: MusicPlayer
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!4 &1720980012
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1720980011}
+  serializedVersion: 2
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: 0, y: 0, z: 0}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 786422205}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!114 &1720980013
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1720980011}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: aa260002ae6056b0a8a6a27b18d83094, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  tracks:
+  - title: "N\u1EAFng S\u1EDBm"
+    clip: {fileID: 8300000, guid: 8998f2bcc41558bbba0a53c6b0828c31, type: 3}
+  - title: "Retro 98"
+    clip: {fileID: 8300000, guid: b803de4bd74951e6b0e772691a810940, type: 3}
+  - title: "Bossa Chi\u1EC1u"
+    clip: {fileID: 8300000, guid: 39c102c7066c5fe4bf6a9a359a307e5f, type: 3}
+  masterVolume: 0.55
+  fadeSeconds: 0.5
 --- !u!1660057539 &9223372036854775807
 SceneRoots:
   m_ObjectHideFlags: 0
