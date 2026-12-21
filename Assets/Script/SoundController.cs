@@ -1,20 +1,45 @@
-﻿using System.Collections;
-using System.Collections.Generic;
+﻿using Line98.Presentation;
 using UnityEngine;
 
-public class SoundController : Singleton<SoundController>
+/// <summary>Plays sound effects. A clip left empty in the Inspector is simply silent.</summary>
+public class SoundController : Singleton<SoundController>, IGameAudio
 {
+    [SerializeField] private AudioClip selectedClip;
+    [SerializeField] private AudioClip impossibleClip;
+    [SerializeField] private AudioClip movingClip;
+    [SerializeField] private AudioClip explosionClip;
+    [SerializeField] private AudioClip gameEndedClip;
+
+    private AudioSource source;
+
+    protected override void Awake(){
+        base.Awake();
+        source = gameObject.AddComponent<AudioSource>();
+        source.playOnAwake = false;
+    }
 
     public void PlaySelectedBallSound(){
-        //Cach
+        Play(selectedClip);
     }
 
     public void PlayImpossibleSelectedSound(){
-        //Uhhh Sound
-        //Rung
+        Play(impossibleClip);
     }
 
     public void PlayBallMovingSound(){
-        //pew pew
+        Play(movingClip);
+    }
+
+    public void PlayExplosionSound(){
+        Play(explosionClip);
+    }
+
+    public void PlayGameEndedSound(){
+        Play(gameEndedClip);
+    }
+
+    private void Play(AudioClip clip){
+        if (clip != null)
+            source.PlayOneShot(clip);
     }
 }

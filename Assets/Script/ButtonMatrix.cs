@@ -1,46 +1,48 @@
-﻿using System.Collections;
-using System.Collections.Generic;
-using UnityEngine.UI;
+﻿using System;
+using Line98.Core;
+using Line98.Presentation;
 using UnityEngine;
 
-public class ButtonMatrix : MonoBehaviour
+/// <summary>
+/// Gives every button its board coordinate, forwards clicks, and tells where each cell is.
+/// </summary>
+public class ButtonMatrix : MonoBehaviour, IBoardInput, IBoardLayout
 {
-    private int ballCount;
-    private Matrix9x9<Transform> buttons;
-    [SerializeField] private GameObject buttonPrefab, buttonCanvas;
-
+    [SerializeField] private GameObject buttonCanvas;
     [SerializeField] private GameObject buttonTable;
 
-    private void Awake() {
-        // buttons = new Matrix9x9<Transform>();
-        
-        /**
-         * * TO DO: find the reason that button position is don't same as canvasPosition;
-         * first test: ref to the same cavans => Nothing changes.
-        */
-        // for (int i = 0; i < 9; i++){
-        //     // string name = "row" + i;
-        //     // GameObject newRow = new GameObject(name);
-        //     // newRow.transform.SetParent(buttonCanvas.transform);
-        //     for (int j = 0; j < 9; j++){
-        //         Vector2 positionInWorldSpace = PositionMatrix.instance.GetValue(i, j);
-        //         Vector3 transformationPos = new Vector3(positionInWorldSpace.x, positionInWorldSpace.y, -1);
-        //         GameObject newButton = Instantiate(buttonPrefab, transformationPos, Quaternion.identity, buttonCanvas.transform);
-        //         Vector3 crrPosition = newButton.GetComponent<RectTransform>().localPosition;
-        //         newButton.GetComponent<RectTransform>().localPosition = buttonCanvas.transform.InverseTransformPoint(transformationPos);
+    public event Action<GridPosition> CellClicked;
 
-        //         buttons.SetValue(i, j, newButton);
-        //     }
-        // }
-
+    private void Awake(){
         int rowCount = buttonTable.transform.childCount;
         for (int i = 0; i < rowCount; i++){
             Transform row = buttonTable.transform.GetChild(i);
             int buttonCountThisRow = row.childCount;
             for (int j = 0; j < buttonCountThisRow; j++){
-                // buttons.SetValue(i, j, row.GetChild(j));
-                row.GetChild(j).GetComponent<ButtonAttribute>().position = new Point(i,j);
+                Transform button = row.GetChild(j);
+                button.GetComponent<ButtonAttribute>().position = new Point(i, j);
+                button.GetComponent<ButtonController>().Clicked += OnButtonClicked;
             }
         }
+    }
+
+    /// <summary>
+    /// Reads the position of the button itself, so balls line up at any screen resolution.
+    /// </summary>
+    public Vector2 GetCellPosition(GridPosition position){
+        Transform root = buttonCanvas.transform;
+        Transform current = buttonTable.transform.GetChild(position.Row).GetChild(position.Column);
+
+        Vector3 result = Vector3.zero;
+        while (current != null && current != root){
+            result = current.localPosition
+                + current.localRotation * Vector3.Scale(current.localScale, result);
+            current = current.parent;
+        }
+        return result;
+    }
+
+    private void OnButtonClicked(Point point){
+        CellClicked?.Invoke(new GridPosition(point.x, point.y));
     }
 }
