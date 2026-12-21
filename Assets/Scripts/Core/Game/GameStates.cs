@@ -21,7 +21,7 @@ namespace Line98.Core
             if (session.HasBall(position))
                 session.ChangeState(new BallSelectedState(position));
             else
-                session.RejectMove(position);
+                session.NotifyEmptyCellClicked();
         }
     }
 
@@ -58,7 +58,7 @@ namespace Line98.Core
             }
             else
             {
-                session.RejectMove(position);
+                session.RejectMove(_selected);
                 session.ChangeState(new IdleState());
             }
         }

@@ -7,8 +7,8 @@ namespace Line98.Bootstrap
 {
     /// <summary>
     /// Composition root: the only place that knows all concrete classes and connects them.
-    /// Created automatically when the scene has a BallMatrix. Add it to the scene by hand
-    /// (for example on DevSupport) to change the rules in the Inspector.
+    /// Lives on DevSupport in SampleScene; the rules can be changed there in the Inspector.
+    /// If the first scene has a BallMatrix but no GameManager, one with default values is added.
     /// </summary>
     public sealed class GameManager : Singleton<GameManager>
     {
@@ -16,11 +16,16 @@ namespace Line98.Bootstrap
 
         [SerializeField] private GameConfig config = new GameConfig();
         [SerializeField] private Canvas uiCanvas;
+        [SerializeField] private UiTheme theme;
+
+        [Tooltip("Optional. Shows floating text when a line is cleared.")]
+        [SerializeField] private ClearFeedback clearFeedback;
 
         private GameSession _session;
         private GamePresenter _presenter;
         private IBoardInput _input;
         private IGameHud _hud;
+        private SoundController _sound;
 
         [RuntimeInitializeOnLoadMethod(RuntimeInitializeLoadType.AfterSceneLoad)]
         private static void CreateIfMissing()
@@ -46,14 +51,18 @@ namespace Line98.Bootstrap
 
             board.Initialize(buttons);
             _input = buttons;
-            _hud = GameHud.Create(canvas);
+            _hud = GameHud.Create(canvas, theme != null ? theme : ScriptableObject.CreateInstance<UiTheme>());
+            _sound = SoundController.instance;
             _session = config.CreateSession(board.ColorCount, new PlayerPrefsHighScoreRepository());
 
             _presenter = gameObject.AddComponent<GamePresenter>();
-            _presenter.Bind(_session, board, _hud, SoundController.instance);
+            _presenter.Bind(_session, board, _hud, _sound, new DeviceHaptics(), clearFeedback);
 
             _input.CellClicked += OnCellClicked;
             _hud.RestartClicked += OnRestartClicked;
+            _hud.UndoClicked += OnUndoClicked;
+            _hud.SoundClicked += OnSoundClicked;
+            _hud.SetSoundOn(!_sound.IsMuted);
 
             _session.StartNewGame();
         }
@@ -63,7 +72,11 @@ namespace Line98.Bootstrap
             if (_input != null)
                 _input.CellClicked -= OnCellClicked;
             if (_hud != null)
+            {
                 _hud.RestartClicked -= OnRestartClicked;
+                _hud.UndoClicked -= OnUndoClicked;
+                _hud.SoundClicked -= OnSoundClicked;
+            }
         }
 
         private void OnCellClicked(GridPosition position)
@@ -72,8 +85,22 @@ namespace Line98.Bootstrap
                 _session.ClickCell(position);
         }
 
+        private void OnUndoClicked()
+        {
+            if (!_presenter.IsBusy)
+                _session.Undo();
+        }
+
+        private void OnSoundClicked()
+        {
+            _sound.ToggleMute();
+            _hud.SetSoundOn(!_sound.IsMuted);
+            _sound.PlayButtonSound();
+        }
+
         private void OnRestartClicked()
         {
+            _sound.PlayButtonSound();
             _session.StartNewGame();
         }
 

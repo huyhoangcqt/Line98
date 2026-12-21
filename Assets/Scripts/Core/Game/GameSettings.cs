@@ -7,8 +7,9 @@ namespace Line98.Core
     {
         public int InitialBalls { get; }
         public int BallsPerTurn { get; }
+        public int MaxUndos { get; }
 
-        public GameSettings(int initialBalls, int ballsPerTurn, int minLineLength)
+        public GameSettings(int initialBalls, int ballsPerTurn, int minLineLength, int maxUndos)
         {
             if (initialBalls < 1)
                 throw new ArgumentOutOfRangeException(nameof(initialBalls));
@@ -17,8 +18,12 @@ namespace Line98.Core
             if (ballsPerTurn < 1 || ballsPerTurn >= minLineLength)
                 throw new ArgumentOutOfRangeException(nameof(ballsPerTurn));
 
+            if (maxUndos < 0)
+                throw new ArgumentOutOfRangeException(nameof(maxUndos));
+
             InitialBalls = initialBalls;
             BallsPerTurn = ballsPerTurn;
+            MaxUndos = maxUndos;
         }
     }
 }

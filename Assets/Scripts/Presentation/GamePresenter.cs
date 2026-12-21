@@ -19,11 +19,15 @@ namespace Line98.Presentation
         private IBoardView _board;
         private IGameHud _hud;
         private IGameAudio _audio;
+        private IHaptics _haptics;
+        private ClearFeedback _clearFeedback;
 
         /// <summary>True while animations are running; clicks should be ignored.</summary>
         public bool IsBusy => _isPlaying;
 
-        public void Bind(IGameEvents events, IBoardView board, IGameHud hud, IGameAudio gameAudio)
+        /// <param name="clearFeedback">Optional; may be null.</param>
+        public void Bind(IGameEvents events, IBoardView board, IGameHud hud, IGameAudio gameAudio,
+            IHaptics haptics, ClearFeedback clearFeedback)
         {
             Unbind();
 
@@ -31,18 +35,23 @@ namespace Line98.Presentation
             _board = board;
             _hud = hud;
             _audio = gameAudio;
+            _haptics = haptics;
+            _clearFeedback = clearFeedback;
 
             _events.GameStarted += OnGameStarted;
             _events.BallSelected += OnBallSelected;
             _events.BallDeselected += OnBallDeselected;
+            _events.EmptyCellClicked += OnEmptyCellClicked;
             _events.MoveRejected += OnMoveRejected;
             _events.BallMoved += OnBallMoved;
-            _events.BallsCleared += OnBallsCleared;
+            _events.LineCleared += OnLineCleared;
             _events.BallsSpawned += OnBallsSpawned;
             _events.NextBallsPlanned += OnNextBallsPlanned;
             _events.ScoreChanged += OnScoreChanged;
             _events.RecordBroken += OnRecordBroken;
             _events.GameEnded += OnGameEnded;
+            _events.BoardRestored += OnBoardRestored;
+            _events.UndoStatusChanged += OnUndoStatusChanged;
         }
 
         private void OnDestroy()
@@ -58,14 +67,17 @@ namespace Line98.Presentation
             _events.GameStarted -= OnGameStarted;
             _events.BallSelected -= OnBallSelected;
             _events.BallDeselected -= OnBallDeselected;
+            _events.EmptyCellClicked -= OnEmptyCellClicked;
             _events.MoveRejected -= OnMoveRejected;
             _events.BallMoved -= OnBallMoved;
-            _events.BallsCleared -= OnBallsCleared;
+            _events.LineCleared -= OnLineCleared;
             _events.BallsSpawned -= OnBallsSpawned;
             _events.NextBallsPlanned -= OnNextBallsPlanned;
             _events.ScoreChanged -= OnScoreChanged;
             _events.RecordBroken -= OnRecordBroken;
             _events.GameEnded -= OnGameEnded;
+            _events.BoardRestored -= OnBoardRestored;
+            _events.UndoStatusChanged -= OnUndoStatusChanged;
             _events = null;
         }
 
@@ -94,9 +106,19 @@ namespace Line98.Presentation
             EnqueueAction(() => _board.Deselect(position));
         }
 
-        private void OnMoveRejected(GridPosition position)
+        private void OnEmptyCellClicked()
         {
             EnqueueAction(() => _audio.PlayImpossibleSelectedSound());
+        }
+
+        private void OnMoveRejected(GridPosition position)
+        {
+            EnqueueAction(() =>
+            {
+                _audio.PlayImpossibleSelectedSound();
+                _haptics.PlayLight();
+            });
+            Enqueue(() => _board.Shake(position));
         }
 
         private void OnBallMoved(IReadOnlyList<GridPosition> path)
@@ -105,14 +127,20 @@ namespace Line98.Presentation
             Enqueue(() => _board.Move(path));
         }
 
-        private void OnBallsCleared(IReadOnlyCollection<GridPosition> positions)
+        private void OnLineCleared(LineClear clear)
         {
-            EnqueueAction(() => _audio.PlayExplosionSound());
-            Enqueue(() => _board.Explode(positions));
+            EnqueueAction(() =>
+            {
+                _audio.PlayExplosionSound();
+                if (_clearFeedback != null)
+                    _clearFeedback.Show(clear, _board.GetCenter(clear.Positions));
+            });
+            Enqueue(() => _board.Explode(clear.Positions));
         }
 
         private void OnBallsSpawned(IReadOnlyList<BallSpawn> balls)
         {
+            EnqueueAction(() => _audio.PlaySpawnSound());
             Enqueue(() => _board.Spawn(balls));
         }
 
@@ -128,16 +156,38 @@ namespace Line98.Presentation
 
         private void OnRecordBroken()
         {
-            EnqueueAction(() => _hud.ShowRecordBroken());
+            EnqueueAction(() =>
+            {
+                _audio.PlayRecordSound();
+                _hud.ShowRecordBroken();
+            });
         }
 
         private void OnGameEnded(GameResult result)
         {
             EnqueueAction(() =>
             {
-                _audio.PlayGameEndedSound();
+                if (result.Outcome == GameOutcome.Won)
+                    _audio.PlayRecordSound();
+                else
+                    _audio.PlayGameEndedSound();
                 _hud.ShowResult(result);
             });
+        }
+
+        private void OnBoardRestored(IReadOnlyList<BallSpawn> balls)
+        {
+            EnqueueAction(() =>
+            {
+                _hud.HideMessages();
+                _board.Restore(balls);
+                _audio.PlayUndoSound();
+            });
+        }
+
+        private void OnUndoStatusChanged(int undosLeft, bool canUndo)
+        {
+            EnqueueAction(() => _hud.SetUndo(undosLeft, canUndo));
         }
 
         private void EnqueueAction(Action action)

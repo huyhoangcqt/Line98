@@ -1,0 +1,21 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 114b6f5df57f5738bbf31e1c98fb4fd0, type: 3}
+  m_Name: UiTheme
+  m_EditorClassIdentifier: 
+  panel: {fileID: 21300000, guid: 81416d8fe9ae5ca7a2268e38482e183b, type: 3}
+  button: {fileID: 21300000, guid: 4ac8fb1211db57dba597c0e350e00168, type: 3}
+  undoIcon: {fileID: 21300000, guid: db92c3bda82e588ba046b24529dea011, type: 3}
+  restartIcon: {fileID: 21300000, guid: bb29b2443fed5a3989d36adde28a73d9, type: 3}
+  soundOnIcon: {fileID: 21300000, guid: f160fa485c2a5c2f9a09c4d0e0d60a54, type: 3}
+  soundOffIcon: {fileID: 21300000, guid: 731dad94472f596aa24d6641562cdc5c, type: 3}
+  font: {fileID: 12800000, guid: cf88fac233a8591ca88c28b037a811a6, type: 3}

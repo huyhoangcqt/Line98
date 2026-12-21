@@ -7,121 +7,185 @@ using UnityEngine.UI;
 namespace Line98.Presentation
 {
     /// <summary>
-    /// Score, best score, restart button and result panel.
-    /// Builds itself inside the UI canvas, over the existing navbar.
+    /// Title, scores, the button bar and popups.
+    /// Builds itself inside the UI canvas, around the board of SampleScene.
     /// </summary>
     public sealed class GameHud : MonoBehaviour, IGameHud
     {
-        // The navbar in SampleScene: 708 x 200, centered at y = 362 on the 720-wide canvas.
-        private static readonly Vector2 NavbarPosition = new Vector2(0f, 362f);
-        private static readonly Vector2 NavbarSize = new Vector2(708f, 200f);
-        private static readonly Color CaptionColor = new Color(0.80f, 0.83f, 1f);
-        private static readonly Color ButtonColor = new Color(0.17f, 0.18f, 0.48f);
-        private static readonly Color PanelColor = new Color(0.12f, 0.13f, 0.36f);
-        private static readonly Color HighlightColor = new Color(1f, 0.85f, 0.30f);
-        private const float RecordMessageSeconds = 2f;
+        // Heights on the 720 x 1280 canvas. The board covers y = -455 to 254.
+        private const float TitleY = 545f;
+        private const float RecordMessageY = 482f;
+        private const float ScoreY = 365f;
+        private const float ButtonBarY = -545f;
 
+        private const float CountSeconds = 0.35f;
+        private const float RecordMessageSeconds = 2.5f;
+
+        private UiFactory _ui;
         private Text _scoreText;
         private Text _bestScoreText;
         private Text _recordText;
-        private GameObject _resultPanel;
-        private Text _resultTitle;
-        private Text _resultDetails;
+        private Text _undoCountText;
+        private Button _undoButton;
+        private CanvasGroup _undoGroup;
+        private Image _soundIcon;
+        private Popup _popup;
+
+        private int _score;
+        private bool _canUndo;
+        private Coroutine _countRoutine;
+        private Coroutine _recordRoutine;
 
         public event Action RestartClicked;
+        public event Action UndoClicked;
+        public event Action SoundClicked;
 
-        public static GameHud Create(Canvas canvas)
+        public static GameHud Create(Canvas canvas, UiTheme theme)
         {
-            RectTransform root = UiFactory.CreateRect("GameHud", canvas.transform, Vector2.zero, Vector2.zero);
-            root.anchorMin = Vector2.zero;
-            root.anchorMax = Vector2.one;
+            var ui = new UiFactory(theme);
+            RectTransform root = ui.CreateRect("GameHud", canvas.transform, Vector2.zero, Vector2.zero);
+            UiFactory.Stretch(root);
 
             var hud = root.gameObject.AddComponent<GameHud>();
-            hud.Build();
+            hud.Build(ui);
             return hud;
         }
 
         public void SetScore(int score, int bestScore)
         {
-            _scoreText.text = score.ToString();
+            int previous = _score;
+            _score = score;
             _bestScoreText.text = bestScore.ToString();
+
+            StopRoutine(ref _countRoutine);
+            _scoreText.transform.localScale = Vector3.one;
+
+            if (score > previous)
+                _countRoutine = StartCoroutine(CountUp(previous, score));
+            else
+                _scoreText.text = score.ToString();
+        }
+
+        public void SetUndo(int undosLeft, bool canUndo)
+        {
+            _canUndo = canUndo;
+            _undoCountText.text = undosLeft.ToString();
+            _undoButton.interactable = canUndo;
+            _undoGroup.alpha = canUndo ? 1f : 0.45f;
+        }
+
+        public void SetSoundOn(bool isOn)
+        {
+            _soundIcon.sprite = isOn ? _ui.Theme.SoundOnIcon : _ui.Theme.SoundOffIcon;
         }
 
         public void ShowRecordBroken()
         {
-            StopAllCoroutines();
-            StartCoroutine(FlashRecordMessage());
+            StopRoutine(ref _recordRoutine);
+            _recordRoutine = StartCoroutine(FlashRecordMessage());
         }
 
         public void ShowResult(GameResult result)
         {
-            _resultTitle.text = result.Outcome == GameOutcome.Won ? "CHIẾN THẮNG!" : "HẾT CHỖ TRỐNG!";
-            _resultDetails.text = result.IsNewRecord
-                ? "Kỷ lục mới: " + result.Score
-                : "Điểm của bạn: " + result.Score;
-            _resultDetails.color = result.IsNewRecord ? HighlightColor : Color.white;
-            _resultPanel.SetActive(true);
+            _popup.SetPrimary("Ván mới", NotifyRestart);
+            if (_canUndo)
+                _popup.SetSecondary("Hoàn tác", NotifyUndo);
+            else
+                _popup.SetSecondary(null, null);
+
+            _popup.Show(
+                result.Outcome == GameOutcome.Won ? "CHIẾN THẮNG!" : "HẾT CHỖ TRỐNG!",
+                (result.IsNewRecord ? "Kỷ lục mới: " : "Điểm của bạn: ") + result.Score,
+                result.IsNewRecord ? _ui.Theme.AccentColor : Color.white);
         }
 
         public void HideMessages()
         {
-            StopAllCoroutines();
+            StopRoutine(ref _recordRoutine);
             _recordText.gameObject.SetActive(false);
-            _resultPanel.SetActive(false);
+            _popup.Hide();
         }
 
-        private void Build()
+        private void Build(UiFactory ui)
         {
-            BuildNavbar();
-            BuildResultPanel();
+            _ui = ui;
+            UiTheme theme = ui.Theme;
+
+            ui.CreateText("Title", transform, new Vector2(0f, TitleY), new Vector2(600f, 80f),
+                "LINE 98", 64, Color.white);
+            _recordText = ui.CreateText("RecordMessage", transform, new Vector2(0f, RecordMessageY),
+                new Vector2(600f, 40f), "KỶ LỤC MỚI!", 30, theme.AccentColor);
+
+            _scoreText = CreateScoreCard("ScoreCard", -170f, "ĐIỂM", Color.white);
+            _bestScoreText = CreateScoreCard("BestCard", 170f, "KỶ LỤC", theme.AccentColor);
+
+            BuildButtonBar(theme);
+
+            // Created last, so it covers everything else.
+            _popup = Popup.Create(ui, transform);
             HideMessages();
         }
 
-        private void BuildNavbar()
+        private Text CreateScoreCard(string name, float x, string caption, Color valueColor)
         {
-            RectTransform navbar = UiFactory.CreateRect("Navbar", transform, NavbarPosition, NavbarSize);
-
-            var captionSize = new Vector2(200f, 40f);
-            var valueSize = new Vector2(200f, 70f);
-
-            UiFactory.CreateText("ScoreCaption", navbar, new Vector2(-235f, 42f), captionSize,
-                "ĐIỂM", 28, CaptionColor);
-            _scoreText = UiFactory.CreateText("Score", navbar, new Vector2(-235f, -18f), valueSize,
-                "0", 56, Color.white);
-
-            UiFactory.CreateText("BestCaption", navbar, new Vector2(235f, 42f), captionSize,
-                "KỶ LỤC", 28, CaptionColor);
-            _bestScoreText = UiFactory.CreateText("Best", navbar, new Vector2(235f, -18f), valueSize,
-                "0", 56, Color.white);
-
-            Button restart = UiFactory.CreateButton("RestartButton", navbar, new Vector2(0f, -10f),
-                new Vector2(200f, 72f), "Chơi lại", 32, ButtonColor, Color.white);
-            restart.onClick.AddListener(NotifyRestart);
-
-            _recordText = UiFactory.CreateText("RecordMessage", navbar, new Vector2(0f, 60f),
-                new Vector2(260f, 40f), "KỶ LỤC MỚI!", 32, HighlightColor);
+            Image card = _ui.CreatePanel(name, transform, new Vector2(x, ScoreY),
+                new Vector2(324f, 148f), _ui.Theme.CardColor);
+            _ui.CreateText("Caption", card.transform, new Vector2(0f, 42f), new Vector2(300f, 36f),
+                caption, 24, _ui.Theme.CaptionColor);
+            return _ui.CreateText("Value", card.transform, new Vector2(0f, -18f), new Vector2(300f, 76f),
+                "0", 62, valueColor);
         }
 
-        private void BuildResultPanel()
+        private void BuildButtonBar(UiTheme theme)
         {
-            // Full-screen dimmer; it also blocks clicks on the board behind it.
-            Image dimmer = UiFactory.CreateImage("ResultPanel", transform, Vector2.zero, Vector2.zero,
-                new Color(0f, 0f, 0f, 0.65f));
-            dimmer.rectTransform.anchorMin = Vector2.zero;
-            dimmer.rectTransform.anchorMax = Vector2.one;
-            _resultPanel = dimmer.gameObject;
+            _undoButton = CreateIconButton("UndoButton", -214f, 268f, theme.UndoIcon, "Hoàn tác");
+            _undoButton.onClick.AddListener(NotifyUndo);
+            _undoGroup = _undoButton.gameObject.AddComponent<CanvasGroup>();
 
-            Image window = UiFactory.CreateImage("Window", dimmer.transform, new Vector2(0f, -60f),
-                new Vector2(560f, 380f), PanelColor);
+            Image badge = _ui.CreatePanel("Badge", _undoButton.transform, new Vector2(118f, 42f),
+                new Vector2(50f, 50f), theme.AccentColor);
+            _undoCountText = _ui.CreateText("Count", badge.transform, Vector2.zero, new Vector2(50f, 50f),
+                "0", 28, theme.DarkTextColor);
 
-            _resultTitle = UiFactory.CreateText("Title", window.transform, new Vector2(0f, 110f),
-                new Vector2(520f, 80f), string.Empty, 52, Color.white);
-            _resultDetails = UiFactory.CreateText("Details", window.transform, new Vector2(0f, 20f),
-                new Vector2(520f, 60f), string.Empty, 38, Color.white);
+            Button restart = CreateIconButton("RestartButton", 72f, 268f, theme.RestartIcon, "Ván mới");
+            restart.onClick.AddListener(AskRestart);
 
-            Button playAgain = UiFactory.CreateButton("PlayAgainButton", window.transform,
-                new Vector2(0f, -105f), new Vector2(300f, 90f), "Chơi lại", 40, HighlightColor, PanelColor);
-            playAgain.onClick.AddListener(NotifyRestart);
+            Button sound = CreateIconButton("SoundButton", 285f, 122f, theme.SoundOnIcon, null);
+            sound.onClick.AddListener(() => SoundClicked?.Invoke());
+            _soundIcon = sound.transform.GetChild(0).GetComponent<Image>();
+        }
+
+        private Button CreateIconButton(string name, float x, float width, Sprite icon, string label)
+        {
+            Button button = _ui.CreateButton(name, transform, new Vector2(x, ButtonBarY),
+                new Vector2(width, 104f), _ui.Theme.PrimaryColor);
+
+            // The button art has a darker lower edge, so its face is centered a little higher.
+            const float faceY = 5f;
+            float iconX = label == null ? 0f : -width / 2f + 52f;
+            _ui.CreateImage("Icon", button.transform, new Vector2(iconX, faceY), new Vector2(52f, 52f),
+                icon, Color.white);
+
+            if (label != null)
+            {
+                _ui.CreateText("Label", button.transform, new Vector2(34f, faceY),
+                    new Vector2(width - 90f, 60f), label, 30, Color.white);
+            }
+            return button;
+        }
+
+        /// <summary>A stray tap must not throw away a running game.</summary>
+        private void AskRestart()
+        {
+            if (_score == 0)
+            {
+                NotifyRestart();
+                return;
+            }
+
+            _popup.SetPrimary("Ván mới", NotifyRestart);
+            _popup.SetSecondary("Chơi tiếp", null);
+            _popup.Show("BẮT ĐẦU LẠI?", "Điểm của ván này sẽ mất.", Color.white);
         }
 
         private void NotifyRestart()
@@ -129,11 +193,45 @@ namespace Line98.Presentation
             RestartClicked?.Invoke();
         }
 
+        private void NotifyUndo()
+        {
+            UndoClicked?.Invoke();
+        }
+
+        private IEnumerator CountUp(int from, int to)
+        {
+            for (float time = 0f; time < CountSeconds; time += Time.deltaTime)
+            {
+                float progress = time / CountSeconds;
+                _scoreText.text = Mathf.RoundToInt(Mathf.Lerp(from, to, Easing.OutCubic(progress))).ToString();
+
+                float scale = 1f + 0.2f * Mathf.Sin(progress * Mathf.PI);
+                _scoreText.transform.localScale = new Vector3(scale, scale, 1f);
+                yield return null;
+            }
+            _scoreText.text = to.ToString();
+            _scoreText.transform.localScale = Vector3.one;
+            _countRoutine = null;
+        }
+
         private IEnumerator FlashRecordMessage()
         {
             _recordText.gameObject.SetActive(true);
-            yield return new WaitForSeconds(RecordMessageSeconds);
+            for (float time = 0f; time < RecordMessageSeconds; time += Time.deltaTime)
+            {
+                float scale = 1f + 0.08f * Mathf.Sin(time * 10f);
+                _recordText.transform.localScale = new Vector3(scale, scale, 1f);
+                yield return null;
+            }
             _recordText.gameObject.SetActive(false);
+            _recordRoutine = null;
+        }
+
+        private void StopRoutine(ref Coroutine routine)
+        {
+            if (routine != null)
+                StopCoroutine(routine);
+            routine = null;
         }
     }
 }

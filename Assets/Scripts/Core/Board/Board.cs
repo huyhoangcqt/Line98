@@ -55,6 +55,21 @@ namespace Line98.Core
             return cells;
         }
 
+        /// <summary>Every ball on the board, for example to take a snapshot.</summary>
+        public List<BallSpawn> GetBalls()
+        {
+            var balls = new List<BallSpawn>(BallCount);
+            for (int row = 0; row < Size; row++)
+            {
+                for (int column = 0; column < Size; column++)
+                {
+                    if (_colors[row, column] != NoBall)
+                        balls.Add(new BallSpawn(new GridPosition(row, column), _colors[row, column]));
+                }
+            }
+            return balls;
+        }
+
         public void Place(GridPosition position, int color)
         {
             if (color < 0)

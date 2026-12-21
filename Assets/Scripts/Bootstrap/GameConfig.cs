@@ -13,6 +13,7 @@ namespace Line98.Bootstrap
 
         [SerializeField, Range(1, 40)] private int initialBalls = 5;
         [SerializeField, Range(1, MinLineLength - 1)] private int ballsPerTurn = 3;
+        [SerializeField, Range(0, 20)] private int maxUndos = 3;
         [SerializeField, Min(1)] private int pointsPerLine = 10;
         [SerializeField, Min(0)] private int extraBallBonus = 2;
 
@@ -23,7 +24,7 @@ namespace Line98.Bootstrap
         {
             return new GameSession(
                 new Board(),
-                new GameSettings(initialBalls, ballsPerTurn, MinLineLength),
+                new GameSettings(initialBalls, ballsPerTurn, MinLineLength, maxUndos),
                 new BreadthFirstPathFinder(),
                 new StraightLineDetector(MinLineLength),
                 new QuadraticBonusScore(MinLineLength, pointsPerLine, extraBallBonus),

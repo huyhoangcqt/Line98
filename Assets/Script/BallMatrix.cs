@@ -22,8 +22,11 @@ public class BallMatrix : MonoBehaviour, IBoardView
 
     [Header("Animation")]
     [SerializeField, Min(0.01f)] private float secondsPerCell = 0.04f;
-    [SerializeField, Min(0.01f)] private float spawnSeconds = 0.15f;
-    [SerializeField, Min(0.01f)] private float explodeSeconds = 0.2f;
+    [SerializeField, Min(0.01f)] private float spawnSeconds = 0.2f;
+    [SerializeField, Min(0.01f)] private float landSeconds = 0.12f;
+    [SerializeField, Min(0.01f)] private float explodeSeconds = 0.28f;
+    [SerializeField, Min(0.01f)] private float shakeSeconds = 0.3f;
+    [SerializeField, Min(0f)] private float shakeDistance = 9f;
     [SerializeField, Range(0.1f, 0.9f)] private float previewScale = 0.35f;
 
     private readonly Dictionary<GridPosition, BallController> _balls =
@@ -47,6 +50,21 @@ public class BallMatrix : MonoBehaviour, IBoardView
         _previews.Clear();
         DestroyAll(_exploding);
         _exploding.Clear();
+    }
+
+    public void Restore(IReadOnlyList<BallSpawn> balls)
+    {
+        Clear();
+        foreach (BallSpawn spawn in balls)
+            _balls.Add(spawn.Position, CreateBall(spawn));
+    }
+
+    public Vector3 GetCenter(IReadOnlyCollection<GridPosition> positions)
+    {
+        Vector2 sum = Vector2.zero;
+        foreach (GridPosition position in positions)
+            sum += _layout.GetCellPosition(position);
+        return ballCanvas.transform.TransformPoint(sum / Mathf.Max(1, positions.Count));
     }
 
     public void Select(GridPosition position)
@@ -97,6 +115,31 @@ public class BallMatrix : MonoBehaviour, IBoardView
             }
         }
         ball.Position = _layout.GetCellPosition(to);
+
+        // A small swell when the ball lands.
+        for (float time = 0f; time < landSeconds; time += Time.deltaTime)
+        {
+            ball.Scale = 1f + 0.15f * Mathf.Sin(time / landSeconds * Mathf.PI);
+            yield return null;
+        }
+        ball.Scale = 1f;
+    }
+
+    /// <summary>Shakes the ball from side to side: "I can't get there".</summary>
+    public IEnumerator Shake(GridPosition position)
+    {
+        if (!_balls.TryGetValue(position, out BallController ball))
+            yield break;
+
+        Vector2 home = _layout.GetCellPosition(position);
+        for (float time = 0f; time < shakeSeconds; time += Time.deltaTime)
+        {
+            float progress = time / shakeSeconds;
+            float offset = Mathf.Sin(progress * Mathf.PI * 6f) * shakeDistance * (1f - progress);
+            ball.Position = home + new Vector2(offset, 0f);
+            yield return null;
+        }
+        ball.Position = home;
     }
 
     public IEnumerator Spawn(IReadOnlyList<BallSpawn> balls)
@@ -112,7 +155,7 @@ public class BallMatrix : MonoBehaviour, IBoardView
             spawned.Add(ball);
         }
 
-        return AnimateScale(spawned, previewScale, 1f, spawnSeconds);
+        return Grow(spawned);
     }
 
     public IEnumerator Explode(IReadOnlyCollection<GridPosition> positions)
@@ -126,7 +169,16 @@ public class BallMatrix : MonoBehaviour, IBoardView
             _exploding.Add(ball);
         }
 
-        yield return AnimateScale(_exploding, 1.2f, 0f, explodeSeconds);
+        for (float time = 0f; time < explodeSeconds; time += Time.deltaTime)
+        {
+            // Swells first, then collapses.
+            float progress = time / explodeSeconds;
+            float scale = progress < 0.35f
+                ? Mathf.Lerp(1f, 1.3f, progress / 0.35f)
+                : Mathf.Lerp(1.3f, 0f, (progress - 0.35f) / 0.65f);
+            SetScale(_exploding, scale);
+            yield return null;
+        }
 
         DestroyAll(_exploding);
         _exploding.Clear();
@@ -149,14 +201,14 @@ public class BallMatrix : MonoBehaviour, IBoardView
         return ball;
     }
 
-    private static IEnumerator AnimateScale(List<BallController> balls, float from, float to, float seconds)
+    private IEnumerator Grow(List<BallController> balls)
     {
-        for (float time = 0f; time < seconds; time += Time.deltaTime)
+        for (float time = 0f; time < spawnSeconds; time += Time.deltaTime)
         {
-            SetScale(balls, Mathf.Lerp(from, to, time / seconds));
+            SetScale(balls, Mathf.LerpUnclamped(previewScale, 1f, Easing.OutBack(time / spawnSeconds)));
             yield return null;
         }
-        SetScale(balls, to);
+        SetScale(balls, 1f);
     }
 
     private static void SetScale(List<BallController> balls, float scale)
