@@ -11,4 +11,9 @@ public enum EnumFTType
     Stun,
     Miss,
     DebuffDef,
+    Points,
+    Wow,
+    Great,
+    Amazing,
+    Unbelievable,
 }
