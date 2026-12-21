@@ -1,0 +1,27 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: d7a2d6fbb7efc824daa765b4a06495bd, type: 3}
+  m_Name: FTConfig_Default
+  m_EditorClassIdentifier: 
+  resources:
+  - type: 0
+    prefab: {fileID: 6614020418209977806, guid: 30bf1d52d9fb07947af73444e33cd9ba, type: 3}
+  - type: 1
+    prefab: {fileID: 3671032209592047645, guid: 43beb852319f907418e128c22a670f9b, type: 3}
+  - type: 2
+    prefab: {fileID: 4250491013118233691, guid: 0089ed24995bde140bf99c0ce504e086, type: 3}
+  - type: 3
+    prefab: {fileID: 2901043338646543970, guid: f19ed7eaf9e002d46bc2d814d5c1a60f, type: 3}
+  - type: 4
+    prefab: {fileID: 7372099988819073202, guid: dc3a9e6025b746b4a899cd4ef45e72c8, type: 3}
+  - type: 5
+    prefab: {fileID: 8416913918691309060, guid: 14d1f2209617c7f4b8d2e0e56f19180c, type: 3}
