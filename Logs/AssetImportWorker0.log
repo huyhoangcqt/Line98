@@ -251,3 +251,1497 @@ AssetImportParameters requested are different than current active one (requested
   custom:video-encoder-webm-vp8: eb34c28f22e8b96e1ab97ce403110664 -> 
   custom:audio-decoder-ogg-vorbis: bf7c407c2cedff20999df2af8eb42d56 -> 
   custom:audio-encoder-webm-vorbis: bf7c407c2cedff20999df2af8eb42d56 -> 
+========================================================================
+Received Prepare
+Caller must complete domain reload
+Begin MonoManager ReloadAssembly
+- Loaded All Assemblies, in  0.642 seconds
+Native extension for WindowsStandalone target not found
+Native extension for iOS target not found
+Native extension for Android target not found
+Mono: successfully reloaded assembly
+- Finished resetting the current domain, in 10.453 seconds
+Domain Reload Profiling: 11094ms
+	BeginReloadAssembly (132ms)
+		ExecutionOrderSort (0ms)
+		DisableScriptedObjects (9ms)
+		BackupInstance (0ms)
+		ReleaseScriptingObjects (0ms)
+		CreateAndSetChildDomain (31ms)
+	RebuildCommonClasses (22ms)
+	RebuildNativeTypeToScriptingClass (7ms)
+	initialDomainReloadingComplete (27ms)
+	LoadAllAssembliesAndSetupDomain (453ms)
+		LoadAssemblies (494ms)
+		RebuildTransferFunctionScriptingTraits (0ms)
+		AnalyzeDomain (21ms)
+			TypeCache.Refresh (7ms)
+				TypeCache.ScanAssembly (1ms)
+			ScanForSourceGeneratedMonoScriptInfo (7ms)
+			ResolveRequiredComponents (5ms)
+	FinalizeReload (10454ms)
+		ReleaseScriptCaches (0ms)
+		RebuildScriptCaches (0ms)
+		SetupLoadedEditorAssemblies (524ms)
+			LogAssemblyErrors (0ms)
+			InitializePlatformSupportModulesInManaged (25ms)
+			SetLoadedEditorAssemblies (5ms)
+			RefreshPlugins (0ms)
+			BeforeProcessingInitializeOnLoad (79ms)
+			ProcessInitializeOnLoadAttributes (388ms)
+			ProcessInitializeOnLoadMethodAttributes (23ms)
+			AfterProcessingInitializeOnLoad (4ms)
+			EditorAssembliesLoaded (0ms)
+		ExecutionOrderSort2 (0ms)
+		AwakeInstancesAfterBackupRestoration (9ms)
+Refreshing native plugins compatible for Editor in 3.26 ms, found 4 plugins.
+Preloading 0 native plugins for Editor in 0.00 ms.
+Unloading 4091 Unused Serialized files (Serialized files now loaded: 0)
+Unloading 19 unused Assets / (31.1 KB). Loaded Objects now: 4583.
+Memory consumption went from 140.7 MB to 140.7 MB.
+Total: 2.642700 ms (FindLiveObjects: 0.188600 ms CreateObjectMapping: 0.082300 ms MarkObjects: 2.332400 ms  DeleteObjects: 0.038200 ms)
+
+Prepare: number of updated asset objects reloaded= 0
+AssetImportParameters requested are different than current active one (requested -> active):
+  custom:container-demuxer-ogg: 62fdf1f143b41e24485cea50d1cbac27 -> 
+  custom:video-codec-MediaFoundation-h265: 746d11721c4dcdbdad8f713fa42b33f4 -> 
+  custom:video-decoder-ogg-theora: a1e56fd34408186e4bbccfd4996cb3dc -> 
+  custom:framework-win-MediaFoundation: 216162199b28c13a410421893ffa2e32 -> 
+  custom:CustomObjectIndexerAttribute: 9a22284fe3817be447336de3de66b15e -> 
+  custom:container-demuxer-webm: 4f35f7cbe854078d1ac9338744f61a02 -> 
+  custom:scripting/monoscript/fileName/AudioPreferences.cs: a466af71204c4df4f4b1b2b47e7b7ee1 -> 
+  custom:container-muxer-webm: aa71ff27fc2769a1b78a27578f13a17b -> 
+  custom:video-decoder-webm-vp8: 9c59270c3fd7afecdb556c50c9e8de78 -> 
+  custom:scripting/monoscript/fileName/VolumeRow.cs: 9968b4cbe60387fa9f5048b98bb9d1c4 -> 
+  custom:SearchIndexIgnoredProperties: e643bd26f0fe6173181afceb89e7c659 -> 
+  custom:AudioImporter_EditorPlatform: d09bf68614088b80899f8185d706f6e7 -> 
+  custom:scripting/monoscript/fileName/AudioContracts.cs: f84331f73134dc12f3cfb4d557beb712 -> 
+  custom:scripting/monoscript/fileName/PopupWindow.cs: ffcd59b56854eed64ca21fe4675dad72 -> 
+  custom:scripting/monoscript/fileName/SettingsPopup.cs: c3928914562e0cce2dc4dc1576d6bd01 -> 
+  custom:video-encoder-webm-vp8: eb34c28f22e8b96e1ab97ce403110664 -> 
+  custom:audio-decoder-ogg-vorbis: bf7c407c2cedff20999df2af8eb42d56 -> 
+  custom:scripting/monoscript/fileName/MusicPlayer.cs: a1261c674512306cf9f7968c97db9d9e -> 
+  custom:audio-encoder-webm-vorbis: bf7c407c2cedff20999df2af8eb42d56 -> 
+  custom:scripting/precompiled-assembly-types:Assembly-CSharp: ec1e60a172011ae6cd636b45bf76b07f -> 773a08ce9a2e7f3307c51c158cc21ecb
+========================================================================
+Received Prepare
+Caller must complete domain reload
+Begin MonoManager ReloadAssembly
+- Loaded All Assemblies, in  0.331 seconds
+Native extension for WindowsStandalone target not found
+Native extension for iOS target not found
+Native extension for Android target not found
+Mono: successfully reloaded assembly
+- Finished resetting the current domain, in  0.848 seconds
+Domain Reload Profiling: 1177ms
+	BeginReloadAssembly (118ms)
+		ExecutionOrderSort (0ms)
+		DisableScriptedObjects (8ms)
+		BackupInstance (0ms)
+		ReleaseScriptingObjects (0ms)
+		CreateAndSetChildDomain (30ms)
+	RebuildCommonClasses (21ms)
+	RebuildNativeTypeToScriptingClass (7ms)
+	initialDomainReloadingComplete (19ms)
+	LoadAllAssembliesAndSetupDomain (165ms)
+		LoadAssemblies (211ms)
+		RebuildTransferFunctionScriptingTraits (0ms)
+		AnalyzeDomain (10ms)
+			TypeCache.Refresh (4ms)
+				TypeCache.ScanAssembly (0ms)
+			ScanForSourceGeneratedMonoScriptInfo (0ms)
+			ResolveRequiredComponents (5ms)
+	FinalizeReload (848ms)
+		ReleaseScriptCaches (0ms)
+		RebuildScriptCaches (0ms)
+		SetupLoadedEditorAssemblies (560ms)
+			LogAssemblyErrors (0ms)
+			InitializePlatformSupportModulesInManaged (25ms)
+			SetLoadedEditorAssemblies (5ms)
+			RefreshPlugins (0ms)
+			BeforeProcessingInitializeOnLoad (91ms)
+			ProcessInitializeOnLoadAttributes (406ms)
+			ProcessInitializeOnLoadMethodAttributes (25ms)
+			AfterProcessingInitializeOnLoad (6ms)
+			EditorAssembliesLoaded (0ms)
+		ExecutionOrderSort2 (0ms)
+		AwakeInstancesAfterBackupRestoration (11ms)
+Refreshing native plugins compatible for Editor in 2.22 ms, found 4 plugins.
+Preloading 0 native plugins for Editor in 0.00 ms.
+Unloading 4091 Unused Serialized files (Serialized files now loaded: 0)
+Unloading 19 unused Assets / (31.1 KB). Loaded Objects now: 4587.
+Memory consumption went from 140.7 MB to 140.7 MB.
+Total: 2.700300 ms (FindLiveObjects: 0.188200 ms CreateObjectMapping: 0.090800 ms MarkObjects: 2.389100 ms  DeleteObjects: 0.031500 ms)
+
+Prepare: number of updated asset objects reloaded= 0
+AssetImportParameters requested are different than current active one (requested -> active):
+  custom:container-demuxer-ogg: 62fdf1f143b41e24485cea50d1cbac27 -> 
+  custom:video-codec-MediaFoundation-h265: 746d11721c4dcdbdad8f713fa42b33f4 -> 
+  custom:video-decoder-ogg-theora: a1e56fd34408186e4bbccfd4996cb3dc -> 
+  custom:framework-win-MediaFoundation: 216162199b28c13a410421893ffa2e32 -> 
+  custom:CustomObjectIndexerAttribute: 9a22284fe3817be447336de3de66b15e -> 
+  custom:container-demuxer-webm: 4f35f7cbe854078d1ac9338744f61a02 -> 
+  custom:scripting/monoscript/fileName/AudioPreferences.cs: a466af71204c4df4f4b1b2b47e7b7ee1 -> 
+  custom:container-muxer-webm: aa71ff27fc2769a1b78a27578f13a17b -> 
+  custom:video-decoder-webm-vp8: 9c59270c3fd7afecdb556c50c9e8de78 -> 
+  custom:scripting/monoscript/fileName/VolumeRow.cs: 9968b4cbe60387fa9f5048b98bb9d1c4 -> 
+  custom:SearchIndexIgnoredProperties: e643bd26f0fe6173181afceb89e7c659 -> 
+  custom:AudioImporter_EditorPlatform: d09bf68614088b80899f8185d706f6e7 -> 
+  custom:scripting/monoscript/fileName/AudioContracts.cs: f84331f73134dc12f3cfb4d557beb712 -> 
+  custom:scripting/monoscript/fileName/PopupWindow.cs: ffcd59b56854eed64ca21fe4675dad72 -> 
+  custom:scripting/monoscript/fileName/SettingsPopup.cs: c3928914562e0cce2dc4dc1576d6bd01 -> 
+  custom:video-encoder-webm-vp8: eb34c28f22e8b96e1ab97ce403110664 -> 
+  custom:audio-decoder-ogg-vorbis: bf7c407c2cedff20999df2af8eb42d56 -> 
+  custom:scripting/monoscript/fileName/MusicPlayer.cs: a1261c674512306cf9f7968c97db9d9e -> 
+  custom:audio-encoder-webm-vorbis: bf7c407c2cedff20999df2af8eb42d56 -> 
+  custom:scripting/precompiled-assembly-types:Assembly-CSharp: ec1e60a172011ae6cd636b45bf76b07f -> 773a08ce9a2e7f3307c51c158cc21ecb
+========================================================================
+Received Prepare
+Caller must complete domain reload
+Begin MonoManager ReloadAssembly
+- Loaded All Assemblies, in  0.329 seconds
+Native extension for WindowsStandalone target not found
+Native extension for iOS target not found
+Native extension for Android target not found
+Mono: successfully reloaded assembly
+- Finished resetting the current domain, in  0.854 seconds
+Domain Reload Profiling: 1182ms
+	BeginReloadAssembly (111ms)
+		ExecutionOrderSort (0ms)
+		DisableScriptedObjects (8ms)
+		BackupInstance (0ms)
+		ReleaseScriptingObjects (0ms)
+		CreateAndSetChildDomain (26ms)
+	RebuildCommonClasses (21ms)
+	RebuildNativeTypeToScriptingClass (16ms)
+	initialDomainReloadingComplete (20ms)
+	LoadAllAssembliesAndSetupDomain (159ms)
+		LoadAssemblies (205ms)
+		RebuildTransferFunctionScriptingTraits (0ms)
+		AnalyzeDomain (10ms)
+			TypeCache.Refresh (4ms)
+				TypeCache.ScanAssembly (0ms)
+			ScanForSourceGeneratedMonoScriptInfo (0ms)
+			ResolveRequiredComponents (5ms)
+	FinalizeReload (855ms)
+		ReleaseScriptCaches (0ms)
+		RebuildScriptCaches (0ms)
+		SetupLoadedEditorAssemblies (568ms)
+			LogAssemblyErrors (0ms)
+			InitializePlatformSupportModulesInManaged (29ms)
+			SetLoadedEditorAssemblies (5ms)
+			RefreshPlugins (0ms)
+			BeforeProcessingInitializeOnLoad (91ms)
+			ProcessInitializeOnLoadAttributes (412ms)
+			ProcessInitializeOnLoadMethodAttributes (25ms)
+			AfterProcessingInitializeOnLoad (5ms)
+			EditorAssembliesLoaded (0ms)
+		ExecutionOrderSort2 (0ms)
+		AwakeInstancesAfterBackupRestoration (11ms)
+Refreshing native plugins compatible for Editor in 1.61 ms, found 4 plugins.
+Preloading 0 native plugins for Editor in 0.00 ms.
+Unloading 4091 Unused Serialized files (Serialized files now loaded: 0)
+Unloading 19 unused Assets / (31.1 KB). Loaded Objects now: 4591.
+Memory consumption went from 140.8 MB to 140.7 MB.
+Total: 2.693900 ms (FindLiveObjects: 0.189800 ms CreateObjectMapping: 0.143700 ms MarkObjects: 2.326700 ms  DeleteObjects: 0.032900 ms)
+
+Prepare: number of updated asset objects reloaded= 0
+AssetImportParameters requested are different than current active one (requested -> active):
+  custom:container-demuxer-ogg: 62fdf1f143b41e24485cea50d1cbac27 -> 
+  custom:video-codec-MediaFoundation-h265: 746d11721c4dcdbdad8f713fa42b33f4 -> 
+  custom:video-decoder-ogg-theora: a1e56fd34408186e4bbccfd4996cb3dc -> 
+  custom:framework-win-MediaFoundation: 216162199b28c13a410421893ffa2e32 -> 
+  custom:CustomObjectIndexerAttribute: 9a22284fe3817be447336de3de66b15e -> 
+  custom:container-demuxer-webm: 4f35f7cbe854078d1ac9338744f61a02 -> 
+  custom:scripting/monoscript/fileName/AudioPreferences.cs: a466af71204c4df4f4b1b2b47e7b7ee1 -> 
+  custom:container-muxer-webm: aa71ff27fc2769a1b78a27578f13a17b -> 
+  custom:video-decoder-webm-vp8: 9c59270c3fd7afecdb556c50c9e8de78 -> 
+  custom:scripting/monoscript/fileName/VolumeRow.cs: 9968b4cbe60387fa9f5048b98bb9d1c4 -> 
+  custom:SearchIndexIgnoredProperties: e643bd26f0fe6173181afceb89e7c659 -> 
+  custom:AudioImporter_EditorPlatform: d09bf68614088b80899f8185d706f6e7 -> 
+  custom:scripting/monoscript/fileName/AudioContracts.cs: f84331f73134dc12f3cfb4d557beb712 -> 
+  custom:scripting/monoscript/fileName/PopupWindow.cs: ffcd59b56854eed64ca21fe4675dad72 -> 
+  custom:scripting/monoscript/fileName/SettingsPopup.cs: c3928914562e0cce2dc4dc1576d6bd01 -> 
+  custom:video-encoder-webm-vp8: eb34c28f22e8b96e1ab97ce403110664 -> 
+  custom:audio-decoder-ogg-vorbis: bf7c407c2cedff20999df2af8eb42d56 -> 
+  custom:scripting/monoscript/fileName/MusicPlayer.cs: a1261c674512306cf9f7968c97db9d9e -> 
+  custom:audio-encoder-webm-vorbis: bf7c407c2cedff20999df2af8eb42d56 -> 
+  custom:scripting/precompiled-assembly-types:Assembly-CSharp: ec1e60a172011ae6cd636b45bf76b07f -> 773a08ce9a2e7f3307c51c158cc21ecb
+========================================================================
+Received Prepare
+Caller must complete domain reload
+Begin MonoManager ReloadAssembly
+- Loaded All Assemblies, in  0.360 seconds
+Native extension for WindowsStandalone target not found
+Native extension for iOS target not found
+Native extension for Android target not found
+Mono: successfully reloaded assembly
+- Finished resetting the current domain, in  0.761 seconds
+Domain Reload Profiling: 1119ms
+	BeginReloadAssembly (116ms)
+		ExecutionOrderSort (0ms)
+		DisableScriptedObjects (8ms)
+		BackupInstance (0ms)
+		ReleaseScriptingObjects (0ms)
+		CreateAndSetChildDomain (26ms)
+	RebuildCommonClasses (22ms)
+	RebuildNativeTypeToScriptingClass (7ms)
+	initialDomainReloadingComplete (22ms)
+	LoadAllAssembliesAndSetupDomain (192ms)
+		LoadAssemblies (230ms)
+		RebuildTransferFunctionScriptingTraits (0ms)
+		AnalyzeDomain (21ms)
+			TypeCache.Refresh (8ms)
+				TypeCache.ScanAssembly (1ms)
+			ScanForSourceGeneratedMonoScriptInfo (7ms)
+			ResolveRequiredComponents (5ms)
+	FinalizeReload (761ms)
+		ReleaseScriptCaches (0ms)
+		RebuildScriptCaches (0ms)
+		SetupLoadedEditorAssemblies (490ms)
+			LogAssemblyErrors (0ms)
+			InitializePlatformSupportModulesInManaged (20ms)
+			SetLoadedEditorAssemblies (5ms)
+			RefreshPlugins (0ms)
+			BeforeProcessingInitializeOnLoad (81ms)
+			ProcessInitializeOnLoadAttributes (354ms)
+			ProcessInitializeOnLoadMethodAttributes (26ms)
+			AfterProcessingInitializeOnLoad (4ms)
+			EditorAssembliesLoaded (0ms)
+		ExecutionOrderSort2 (0ms)
+		AwakeInstancesAfterBackupRestoration (8ms)
+Refreshing native plugins compatible for Editor in 1.42 ms, found 4 plugins.
+Preloading 0 native plugins for Editor in 0.00 ms.
+Unloading 4097 Unused Serialized files (Serialized files now loaded: 0)
+Unloading 19 unused Assets / (31.1 KB). Loaded Objects now: 4601.
+Memory consumption went from 140.9 MB to 140.8 MB.
+Total: 2.441400 ms (FindLiveObjects: 0.197700 ms CreateObjectMapping: 0.092800 ms MarkObjects: 2.117300 ms  DeleteObjects: 0.032700 ms)
+
+Prepare: number of updated asset objects reloaded= 0
+AssetImportParameters requested are different than current active one (requested -> active):
+  custom:container-demuxer-ogg: 62fdf1f143b41e24485cea50d1cbac27 -> 
+  custom:scripting/monoscript/fileName/IFloatingTextMgr.cs: 9ab390bcc19b463abd48df2ecf7d37ee -> 
+  custom:video-codec-MediaFoundation-h265: 746d11721c4dcdbdad8f713fa42b33f4 -> 
+  custom:video-decoder-ogg-theora: a1e56fd34408186e4bbccfd4996cb3dc -> 
+  custom:scripting/monoscript/fileName/PooledFloatingText.cs: c0b2f1950940f8ccce7eacca6376fa3d -> 
+  custom:framework-win-MediaFoundation: 216162199b28c13a410421893ffa2e32 -> 
+  custom:scripting/monoscript/fileName/FTPool.cs: 7fd6d6a37de6c171a36d785362885743 -> 
+  custom:CustomObjectIndexerAttribute: 9a22284fe3817be447336de3de66b15e -> 
+  custom:container-demuxer-webm: 4f35f7cbe854078d1ac9338744f61a02 -> 
+  custom:scripting/monoscript/fileName/AudioPreferences.cs: a466af71204c4df4f4b1b2b47e7b7ee1 -> 
+  custom:container-muxer-webm: aa71ff27fc2769a1b78a27578f13a17b -> 
+  custom:scripting/monoscript/fileName/FloatingTextMgr.cs: 7b2178e42aae4e1d81ae96a92834bba3 -> 
+  custom:video-decoder-webm-vp8: 9c59270c3fd7afecdb556c50c9e8de78 -> 
+  custom:scripting/monoscript/fileName/VolumeRow.cs: 9968b4cbe60387fa9f5048b98bb9d1c4 -> 
+  custom:SearchIndexIgnoredProperties: e643bd26f0fe6173181afceb89e7c659 -> 
+  custom:AudioImporter_EditorPlatform: d09bf68614088b80899f8185d706f6e7 -> 
+  custom:scripting/monoscript/fileName/AudioContracts.cs: f84331f73134dc12f3cfb4d557beb712 -> 
+  custom:scripting/monoscript/fileName/FTConfig.cs: e209c5ae615d60fba502b19a5081927e -> 
+  custom:scripting/monoscript/fileName/PopupWindow.cs: ffcd59b56854eed64ca21fe4675dad72 -> 
+  custom:scripting/monoscript/fileName/SettingsPopup.cs: c3928914562e0cce2dc4dc1576d6bd01 -> 
+  custom:video-encoder-webm-vp8: eb34c28f22e8b96e1ab97ce403110664 -> 
+  custom:audio-decoder-ogg-vorbis: bf7c407c2cedff20999df2af8eb42d56 -> 
+  custom:scripting/monoscript/fileName/MusicPlayer.cs: a1261c674512306cf9f7968c97db9d9e -> 
+  custom:audio-encoder-webm-vorbis: bf7c407c2cedff20999df2af8eb42d56 -> 
+  custom:scripting/precompiled-assembly-types:Assembly-CSharp: dcad470acbafe70171835630189bc8a7 -> 773a08ce9a2e7f3307c51c158cc21ecb
+========================================================================
+Received Import Request.
+  Time since last request: 839178.310997 seconds.
+  path: Assets/MyPackage/FloatingText/Resources/Prefabs/FT_Miss.prefab
+  artifactKey: Guid(7f1943aa6162ac446b0e5fe3549ac4a7) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/MyPackage/FloatingText/Resources/Prefabs/FT_Miss.prefab using Guid(7f1943aa6162ac446b0e5fe3549ac4a7) Importer(815301076,1909f56bfc062723c751e8b465ee728b) [PhysX] Initialized MultithreadedTaskDispatcher with 20 workers.
+[PhysX] Initialized MultithreadedTaskDispatcher with 20 workers.
+ -> (artifact id: 'a531807b6dafd6fc79f28aa1cd63109e') in 0.095741 seconds
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 9
+========================================================================
+Received Import Request.
+  Time since last request: 0.000146 seconds.
+  path: Assets/MyPackage/FloatingText/Resources/Fonts/LiberationSans SDF - Outline - FloatingText_Heal.mat
+  artifactKey: Guid(f0e3495d1d1bd19449e2b5d9f14c36e3) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/MyPackage/FloatingText/Resources/Fonts/LiberationSans SDF - Outline - FloatingText_Heal.mat using Guid(f0e3495d1d1bd19449e2b5d9f14c36e3) Importer(815301076,1909f56bfc062723c751e8b465ee728b) [PhysX] Initialized MultithreadedTaskDispatcher with 20 workers.
+[PhysX] Initialized MultithreadedTaskDispatcher with 20 workers.
+ -> (artifact id: '5a7f4ea75af78ec5ac6d9a96a38c0d33') in 0.025604 seconds
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 1
+========================================================================
+Received Import Request.
+  Time since last request: 0.001716 seconds.
+  path: Assets/MyPackage/FloatingText/Resources/Prefabs/FT_Debuff_Def.prefab
+  artifactKey: Guid(dcff2427b55c0754d8d6bbec025b195f) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/MyPackage/FloatingText/Resources/Prefabs/FT_Debuff_Def.prefab using Guid(dcff2427b55c0754d8d6bbec025b195f) Importer(815301076,1909f56bfc062723c751e8b465ee728b) [PhysX] Initialized MultithreadedTaskDispatcher with 20 workers.
+[PhysX] Initialized MultithreadedTaskDispatcher with 20 workers.
+ -> (artifact id: '63157c392eb7a5d150234185c82a05c6') in 0.020035 seconds
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 9
+========================================================================
+Received Import Request.
+  Time since last request: 0.000943 seconds.
+  path: Assets/MyPackage/FloatingText/Resources/Prefabs
+  artifactKey: Guid(83146420deb556c4d8592303012f7047) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/MyPackage/FloatingText/Resources/Prefabs using Guid(83146420deb556c4d8592303012f7047) Importer(815301076,1909f56bfc062723c751e8b465ee728b) [PhysX] Initialized MultithreadedTaskDispatcher with 20 workers.
+ -> (artifact id: 'c4cf902c5315e3414357321c1f51eec1') in 0.000383 seconds
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 0
+========================================================================
+Received Import Request.
+  Time since last request: 0.001403 seconds.
+  path: Assets/MyPackage/FloatingText/Resources/FloatingText.png
+  artifactKey: Guid(e19a40a04a66a0f4c9676abe6f195bf4) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/MyPackage/FloatingText/Resources/FloatingText.png using Guid(e19a40a04a66a0f4c9676abe6f195bf4) Importer(815301076,1909f56bfc062723c751e8b465ee728b) [PhysX] Initialized MultithreadedTaskDispatcher with 20 workers.
+[PhysX] Initialized MultithreadedTaskDispatcher with 20 workers.
+ -> (artifact id: '318276d4da4496d0423c3c16464b60bf') in 0.069621 seconds
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 12
+========================================================================
+Received Import Request.
+  Time since last request: 0.001123 seconds.
+  path: Assets/MyPackage/FloatingText/Resources/Prefabs/FT_Critical.prefab
+  artifactKey: Guid(43beb852319f907418e128c22a670f9b) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/MyPackage/FloatingText/Resources/Prefabs/FT_Critical.prefab using Guid(43beb852319f907418e128c22a670f9b) Importer(815301076,1909f56bfc062723c751e8b465ee728b) [PhysX] Initialized MultithreadedTaskDispatcher with 20 workers.
+ -> (artifact id: '9e89ff38e11e63c1be0016f3dc328816') in 0.000701 seconds
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 0
+========================================================================
+Received Import Request.
+  Time since last request: 0.001635 seconds.
+  path: Assets/MyPackage/FloatingText/Resources/Fonts/LiberationSans SDF - Outline - FloatingText_Critical.mat
+  artifactKey: Guid(d93d576af43277a4481fd2e90958a3f3) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/MyPackage/FloatingText/Resources/Fonts/LiberationSans SDF - Outline - FloatingText_Critical.mat using Guid(d93d576af43277a4481fd2e90958a3f3) Importer(815301076,1909f56bfc062723c751e8b465ee728b) [PhysX] Initialized MultithreadedTaskDispatcher with 20 workers.
+[PhysX] Initialized MultithreadedTaskDispatcher with 20 workers.
+ -> (artifact id: '7f40439a250e1d7e807eb37e26064f97') in 0.008048 seconds
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 1
+========================================================================
+Received Import Request.
+  Time since last request: 0.000993 seconds.
+  path: Assets/MyPackage/FloatingText
+  artifactKey: Guid(b613e60deeb94044da1abfaaa709a4d6) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/MyPackage/FloatingText using Guid(b613e60deeb94044da1abfaaa709a4d6) Importer(815301076,1909f56bfc062723c751e8b465ee728b) [PhysX] Initialized MultithreadedTaskDispatcher with 20 workers.
+ -> (artifact id: 'f51ca5c3513fa040c3f5b97e130c4cf2') in 0.000325 seconds
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 0
+========================================================================
+Received Import Request.
+  Time since last request: 0.001154 seconds.
+  path: Assets/MyPackage/FloatingText/Resources/Prefabs/FT_Freeze.prefab
+  artifactKey: Guid(f599a3b9558dc024bad12686de4546a3) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/MyPackage/FloatingText/Resources/Prefabs/FT_Freeze.prefab using Guid(f599a3b9558dc024bad12686de4546a3) Importer(815301076,1909f56bfc062723c751e8b465ee728b) [PhysX] Initialized MultithreadedTaskDispatcher with 20 workers.
+[PhysX] Initialized MultithreadedTaskDispatcher with 20 workers.
+ -> (artifact id: '0aff4fbf0a8ad9ad918e4d1eb5333784') in 0.020939 seconds
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 9
+========================================================================
+Received Import Request.
+  Time since last request: 0.001288 seconds.
+  path: Assets/MyPackage/FloatingText/Resources/FLoatingTextMgr.prefab
+  artifactKey: Guid(91545f4965211cb4abbb4ce4806f0e45) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/MyPackage/FloatingText/Resources/FLoatingTextMgr.prefab using Guid(91545f4965211cb4abbb4ce4806f0e45) Importer(815301076,1909f56bfc062723c751e8b465ee728b) [PhysX] Initialized MultithreadedTaskDispatcher with 20 workers.
+ -> (artifact id: '418f3239264d5e3b9fb3ea2ab276c040') in 0.000525 seconds
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 0
+========================================================================
+Received Import Request.
+  Time since last request: 0.001554 seconds.
+  path: Assets/MyPackage/FloatingText/Scripts/PooledFloatingText.cs
+  artifactKey: Guid(9439bedde438be34991457b815f95104) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/MyPackage/FloatingText/Scripts/PooledFloatingText.cs using Guid(9439bedde438be34991457b815f95104) Importer(815301076,1909f56bfc062723c751e8b465ee728b) [PhysX] Initialized MultithreadedTaskDispatcher with 20 workers.
+ -> (artifact id: 'f2a2ed6b51782c7ae4e48625025415b3') in 0.000412 seconds
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 0
+========================================================================
+Received Import Request.
+  Time since last request: 0.001450 seconds.
+  path: Assets/MyPackage/FloatingText/Scripts/FTPool.cs
+  artifactKey: Guid(06a1f1d0700ab394eaafa1bf3419b638) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/MyPackage/FloatingText/Scripts/FTPool.cs using Guid(06a1f1d0700ab394eaafa1bf3419b638) Importer(815301076,1909f56bfc062723c751e8b465ee728b) [PhysX] Initialized MultithreadedTaskDispatcher with 20 workers.
+ -> (artifact id: '5e489f772ea0accd48140529d32df8ff') in 0.000322 seconds
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 0
+========================================================================
+Received Import Request.
+  Time since last request: 0.000997 seconds.
+  path: Assets/MyPackage/FloatingText/Scripts/FloatingTextMgr.cs
+  artifactKey: Guid(49f3035cb265f58438113a74c97ad14e) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/MyPackage/FloatingText/Scripts/FloatingTextMgr.cs using Guid(49f3035cb265f58438113a74c97ad14e) Importer(815301076,1909f56bfc062723c751e8b465ee728b) [PhysX] Initialized MultithreadedTaskDispatcher with 20 workers.
+ -> (artifact id: 'fc59f23a74d97ed31d6cee030f4370e2') in 0.000230 seconds
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 0
+========================================================================
+Received Import Request.
+  Time since last request: 0.000713 seconds.
+  path: Assets/MyPackage/FloatingText/Resources/Fonts
+  artifactKey: Guid(2a536395d555698428642138ea8da380) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/MyPackage/FloatingText/Resources/Fonts using Guid(2a536395d555698428642138ea8da380) Importer(815301076,1909f56bfc062723c751e8b465ee728b) [PhysX] Initialized MultithreadedTaskDispatcher with 20 workers.
+ -> (artifact id: 'd1d8ddd4beb61946bff605686d904226') in 0.000262 seconds
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 0
+========================================================================
+Received Import Request.
+  Time since last request: 0.001184 seconds.
+  path: Assets/MyPackage/FloatingText/Resources/Prefabs/FT_Block.prefab
+  artifactKey: Guid(f19ed7eaf9e002d46bc2d814d5c1a60f) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/MyPackage/FloatingText/Resources/Prefabs/FT_Block.prefab using Guid(f19ed7eaf9e002d46bc2d814d5c1a60f) Importer(815301076,1909f56bfc062723c751e8b465ee728b) [PhysX] Initialized MultithreadedTaskDispatcher with 20 workers.
+[PhysX] Initialized MultithreadedTaskDispatcher with 20 workers.
+ -> (artifact id: '96caa1bcf79879f3fd19a0de0e3b2c74') in 0.019016 seconds
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 9
+========================================================================
+Received Import Request.
+  Time since last request: 0.001293 seconds.
+  path: Assets/MyPackage/FloatingText/Resources/Prefabs/FT_Poison.prefab
+  artifactKey: Guid(14d1f2209617c7f4b8d2e0e56f19180c) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/MyPackage/FloatingText/Resources/Prefabs/FT_Poison.prefab using Guid(14d1f2209617c7f4b8d2e0e56f19180c) Importer(815301076,1909f56bfc062723c751e8b465ee728b) [PhysX] Initialized MultithreadedTaskDispatcher with 20 workers.
+[PhysX] Initialized MultithreadedTaskDispatcher with 20 workers.
+ -> (artifact id: 'df7aba033ac4e13bf9298ffdd5644fe7') in 0.018446 seconds
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 9
+========================================================================
+Received Import Request.
+  Time since last request: 0.001649 seconds.
+  path: Assets/MyPackage/FloatingText/Resources/Prefabs/FT_Burn.prefab
+  artifactKey: Guid(dc3a9e6025b746b4a899cd4ef45e72c8) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/MyPackage/FloatingText/Resources/Prefabs/FT_Burn.prefab using Guid(dc3a9e6025b746b4a899cd4ef45e72c8) Importer(815301076,1909f56bfc062723c751e8b465ee728b) [PhysX] Initialized MultithreadedTaskDispatcher with 20 workers.
+[PhysX] Initialized MultithreadedTaskDispatcher with 20 workers.
+ -> (artifact id: '27a145fa934ffbba8dc13904bc6772e6') in 0.019062 seconds
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 9
+========================================================================
+Received Import Request.
+  Time since last request: 0.001287 seconds.
+  path: Assets/MyPackage/FloatingText/Resources/Fonts/LiberationSans SDF - Outline - Damage.mat
+  artifactKey: Guid(8ce33d69ad8b5b840ae12cbdd5a6819f) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/MyPackage/FloatingText/Resources/Fonts/LiberationSans SDF - Outline - Damage.mat using Guid(8ce33d69ad8b5b840ae12cbdd5a6819f) Importer(815301076,1909f56bfc062723c751e8b465ee728b) [PhysX] Initialized MultithreadedTaskDispatcher with 20 workers.
+[PhysX] Initialized MultithreadedTaskDispatcher with 20 workers.
+ -> (artifact id: '5dec074840296fd3af98ca05ae9d5f47') in 0.005673 seconds
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 1
+========================================================================
+Received Import Request.
+  Time since last request: 0.001422 seconds.
+  path: Assets/MyPackage/FloatingText/Scripts/IFloatingTextMgr.cs
+  artifactKey: Guid(bef0b68f98455c245b82711f2235c182) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/MyPackage/FloatingText/Scripts/IFloatingTextMgr.cs using Guid(bef0b68f98455c245b82711f2235c182) Importer(815301076,1909f56bfc062723c751e8b465ee728b) [PhysX] Initialized MultithreadedTaskDispatcher with 20 workers.
+ -> (artifact id: 'c2d7b1e36b1debf937f9dcbafc3be05e') in 0.000292 seconds
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 0
+========================================================================
+Received Import Request.
+  Time since last request: 0.000714 seconds.
+  path: Assets/MyPackage/FloatingText/Scripts
+  artifactKey: Guid(608e63c394ce3254f8d3130a3f0ef0ff) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/MyPackage/FloatingText/Scripts using Guid(608e63c394ce3254f8d3130a3f0ef0ff) Importer(815301076,1909f56bfc062723c751e8b465ee728b) [PhysX] Initialized MultithreadedTaskDispatcher with 20 workers.
+ -> (artifact id: '755a72ef013c609922d32488e49c5d7b') in 0.000257 seconds
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 0
+========================================================================
+Received Import Request.
+  Time since last request: 0.001124 seconds.
+  path: Assets/MyPackage/FloatingText/Resources/Prefabs/FT_Damage.prefab
+  artifactKey: Guid(30bf1d52d9fb07947af73444e33cd9ba) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/MyPackage/FloatingText/Resources/Prefabs/FT_Damage.prefab using Guid(30bf1d52d9fb07947af73444e33cd9ba) Importer(815301076,1909f56bfc062723c751e8b465ee728b) [PhysX] Initialized MultithreadedTaskDispatcher with 20 workers.
+ -> (artifact id: '231ff0c67db1eb737ecbad5a2cb559f9') in 0.000345 seconds
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 0
+========================================================================
+Received Import Request.
+  Time since last request: 0.001078 seconds.
+  path: Assets/MyPackage/FloatingText/Resources/Prefabs/FT_Heal.prefab
+  artifactKey: Guid(0089ed24995bde140bf99c0ce504e086) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/MyPackage/FloatingText/Resources/Prefabs/FT_Heal.prefab using Guid(0089ed24995bde140bf99c0ce504e086) Importer(815301076,1909f56bfc062723c751e8b465ee728b) [PhysX] Initialized MultithreadedTaskDispatcher with 20 workers.
+ -> (artifact id: 'c64bc153f5a5afaa6b4321b998c2bdfb') in 0.000304 seconds
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 0
+========================================================================
+Received Import Request.
+  Time since last request: 0.000942 seconds.
+  path: Assets/MyPackage/FloatingText/Resources/FTConfig_Default.asset
+  artifactKey: Guid(e127ce5157919f64aadb9ce5b6adb593) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/MyPackage/FloatingText/Resources/FTConfig_Default.asset using Guid(e127ce5157919f64aadb9ce5b6adb593) Importer(815301076,1909f56bfc062723c751e8b465ee728b) [PhysX] Initialized MultithreadedTaskDispatcher with 20 workers.
+ -> (artifact id: 'f3d63fb0aa9a862cdb230970f80bf53e') in 0.002327 seconds
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 23
+========================================================================
+Received Import Request.
+  Time since last request: 0.000999 seconds.
+  path: Assets/MyPackage/FloatingText/Scripts/FTConfig.cs
+  artifactKey: Guid(d7a2d6fbb7efc824daa765b4a06495bd) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/MyPackage/FloatingText/Scripts/FTConfig.cs using Guid(d7a2d6fbb7efc824daa765b4a06495bd) Importer(815301076,1909f56bfc062723c751e8b465ee728b) [PhysX] Initialized MultithreadedTaskDispatcher with 20 workers.
+ -> (artifact id: '2bfd489839e1f5f7109fbe9c6e8b2b47') in 0.000313 seconds
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 0
+========================================================================
+Received Import Request.
+  Time since last request: 0.000719 seconds.
+  path: Assets/MyPackage/FloatingText/Resources
+  artifactKey: Guid(6a763d7d2edef404fa14dc585ecd3e1e) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/MyPackage/FloatingText/Resources using Guid(6a763d7d2edef404fa14dc585ecd3e1e) Importer(815301076,1909f56bfc062723c751e8b465ee728b) [PhysX] Initialized MultithreadedTaskDispatcher with 20 workers.
+ -> (artifact id: '87451115cd080343db939de55ad97b34') in 0.000245 seconds
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 0
+========================================================================
+Received Import Request.
+  Time since last request: 0.001038 seconds.
+  path: Assets/MyPackage/FloatingText/Scripts/EnumFTType.cs
+  artifactKey: Guid(8dc323e6ddae07e4e94e178f64410d1f) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/MyPackage/FloatingText/Scripts/EnumFTType.cs using Guid(8dc323e6ddae07e4e94e178f64410d1f) Importer(815301076,1909f56bfc062723c751e8b465ee728b) [PhysX] Initialized MultithreadedTaskDispatcher with 20 workers.
+ -> (artifact id: 'a59e415797428b88cb0ecf95ff83f8fa') in 0.000277 seconds
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 0
+========================================================================
+Received Import Request.
+  Time since last request: 0.001069 seconds.
+  path: Assets/MyPackage/FloatingText/Resources/Prefabs/FT_Stun.prefab
+  artifactKey: Guid(7d061ab91bd156344b325c243437913d) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/MyPackage/FloatingText/Resources/Prefabs/FT_Stun.prefab using Guid(7d061ab91bd156344b325c243437913d) Importer(815301076,1909f56bfc062723c751e8b465ee728b) [PhysX] Initialized MultithreadedTaskDispatcher with 20 workers.
+[PhysX] Initialized MultithreadedTaskDispatcher with 20 workers.
+ -> (artifact id: 'cc776360982962ebb52e96bee1abb9e6') in 0.014731 seconds
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 9
+========================================================================
+Received Prepare
+Caller must complete domain reload
+Begin MonoManager ReloadAssembly
+- Loaded All Assemblies, in  0.418 seconds
+Native extension for WindowsStandalone target not found
+Native extension for iOS target not found
+Native extension for Android target not found
+Mono: successfully reloaded assembly
+- Finished resetting the current domain, in  0.799 seconds
+Domain Reload Profiling: 1216ms
+	BeginReloadAssembly (142ms)
+		ExecutionOrderSort (0ms)
+		DisableScriptedObjects (8ms)
+		BackupInstance (0ms)
+		ReleaseScriptingObjects (0ms)
+		CreateAndSetChildDomain (40ms)
+	RebuildCommonClasses (27ms)
+	RebuildNativeTypeToScriptingClass (8ms)
+	initialDomainReloadingComplete (24ms)
+	LoadAllAssembliesAndSetupDomain (215ms)
+		LoadAssemblies (262ms)
+		RebuildTransferFunctionScriptingTraits (0ms)
+		AnalyzeDomain (23ms)
+			TypeCache.Refresh (9ms)
+				TypeCache.ScanAssembly (1ms)
+			ScanForSourceGeneratedMonoScriptInfo (8ms)
+			ResolveRequiredComponents (5ms)
+	FinalizeReload (800ms)
+		ReleaseScriptCaches (0ms)
+		RebuildScriptCaches (0ms)
+		SetupLoadedEditorAssemblies (493ms)
+			LogAssemblyErrors (0ms)
+			InitializePlatformSupportModulesInManaged (22ms)
+			SetLoadedEditorAssemblies (5ms)
+			RefreshPlugins (0ms)
+			BeforeProcessingInitializeOnLoad (83ms)
+			ProcessInitializeOnLoadAttributes (355ms)
+			ProcessInitializeOnLoadMethodAttributes (24ms)
+			AfterProcessingInitializeOnLoad (5ms)
+			EditorAssembliesLoaded (0ms)
+		ExecutionOrderSort2 (0ms)
+		AwakeInstancesAfterBackupRestoration (9ms)
+Shader 'TextMeshPro/Distance Field Overlay': fallback shader 'TextMeshPro/Mobile/Distance Field' not found
+Shader 'TextMeshPro/Distance Field SSD': fallback shader 'TextMeshPro/Mobile/Distance Field' not found
+Shader 'TextMeshPro/Distance Field': fallback shader 'TextMeshPro/Mobile/Distance Field' not found
+Refreshing native plugins compatible for Editor in 1.60 ms, found 4 plugins.
+Preloading 0 native plugins for Editor in 0.00 ms.
+Unloading 4111 Unused Serialized files (Serialized files now loaded: 0)
+Unloading 32 unused Assets / (0.7 MB). Loaded Objects now: 4670.
+Memory consumption went from 149.4 MB to 148.7 MB.
+Total: 2.907700 ms (FindLiveObjects: 0.229900 ms CreateObjectMapping: 0.114700 ms MarkObjects: 2.304700 ms  DeleteObjects: 0.257500 ms)
+
+Prepare: number of updated asset objects reloaded= 0
+AssetImportParameters requested are different than current active one (requested -> active):
+  custom:container-demuxer-ogg: 62fdf1f143b41e24485cea50d1cbac27 -> 
+  custom:scripting/monoscript/fileName/IFloatingTextMgr.cs: 9ab390bcc19b463abd48df2ecf7d37ee -> 
+  custom:video-codec-MediaFoundation-h265: 746d11721c4dcdbdad8f713fa42b33f4 -> 
+  custom:scripting/monoscript/fileName/FloatingTextPop.cs: b27f2bf58164e5a2cda7609a1c8eac14 -> 
+  custom:video-decoder-ogg-theora: a1e56fd34408186e4bbccfd4996cb3dc -> 
+  custom:scripting/monoscript/fileName/PooledFloatingText.cs: c0b2f1950940f8ccce7eacca6376fa3d -> 
+  custom:framework-win-MediaFoundation: 216162199b28c13a410421893ffa2e32 -> 
+  custom:scripting/monoscript/fileName/FTPool.cs: 7fd6d6a37de6c171a36d785362885743 -> 
+  custom:CustomObjectIndexerAttribute: 9a22284fe3817be447336de3de66b15e -> 
+  custom:container-demuxer-webm: 4f35f7cbe854078d1ac9338744f61a02 -> 
+  custom:scripting/monoscript/fileName/AudioPreferences.cs: a466af71204c4df4f4b1b2b47e7b7ee1 -> 
+  custom:container-muxer-webm: aa71ff27fc2769a1b78a27578f13a17b -> 
+  custom:scripting/monoscript/fileName/FloatingTextMgr.cs: 7b2178e42aae4e1d81ae96a92834bba3 -> 
+  custom:video-decoder-webm-vp8: 9c59270c3fd7afecdb556c50c9e8de78 -> 
+  custom:scripting/monoscript/fileName/VolumeRow.cs: 9968b4cbe60387fa9f5048b98bb9d1c4 -> 
+  custom:SearchIndexIgnoredProperties: e643bd26f0fe6173181afceb89e7c659 -> 
+  custom:AudioImporter_EditorPlatform: d09bf68614088b80899f8185d706f6e7 -> 
+  custom:scripting/monoscript/fileName/AudioContracts.cs: f84331f73134dc12f3cfb4d557beb712 -> 
+  custom:scripting/monoscript/fileName/FTConfig.cs: e209c5ae615d60fba502b19a5081927e -> 
+  custom:scripting/monoscript/fileName/PopupWindow.cs: ffcd59b56854eed64ca21fe4675dad72 -> 
+  custom:scripting/monoscript/fileName/FloatingTextFeedback.cs: d5cc868f42d7c53a3e13ec9c1930df46 -> 
+  custom:scripting/monoscript/fileName/SettingsPopup.cs: c3928914562e0cce2dc4dc1576d6bd01 -> 
+  custom:video-encoder-webm-vp8: eb34c28f22e8b96e1ab97ce403110664 -> 
+  custom:audio-decoder-ogg-vorbis: bf7c407c2cedff20999df2af8eb42d56 -> 
+  custom:scripting/monoscript/fileName/MusicPlayer.cs: a1261c674512306cf9f7968c97db9d9e -> 
+  custom:audio-encoder-webm-vorbis: bf7c407c2cedff20999df2af8eb42d56 -> 
+  custom:scripting/precompiled-assembly-types:Assembly-CSharp: 5d9ce5e44cbd8be83c99c1837a804188 -> 773a08ce9a2e7f3307c51c158cc21ecb
+========================================================================
+Received Import Request.
+  Time since last request: 603.930879 seconds.
+  path: Assets/MyPackage/FloatingText/Resources/FTConfig_Default.asset
+  artifactKey: Guid(e127ce5157919f64aadb9ce5b6adb593) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/MyPackage/FloatingText/Resources/FTConfig_Default.asset using Guid(e127ce5157919f64aadb9ce5b6adb593) Importer(815301076,1909f56bfc062723c751e8b465ee728b) [PhysX] Initialized MultithreadedTaskDispatcher with 20 workers.
+ -> (artifact id: '47d29517f91c916e688e94cf3dd886b4') in 0.010473 seconds
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 23
+========================================================================
+Received Import Request.
+  Time since last request: 13.988947 seconds.
+  path: Assets/MyPackage/FloatingText/Resources/Prefabs/FT_Points.prefab
+  artifactKey: Guid(b22b239136c5526a944ebb1f0c44fc31) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/MyPackage/FloatingText/Resources/Prefabs/FT_Points.prefab using Guid(b22b239136c5526a944ebb1f0c44fc31) Importer(815301076,1909f56bfc062723c751e8b465ee728b) [PhysX] Initialized MultithreadedTaskDispatcher with 20 workers.
+ -> (artifact id: 'af5241c744bb78f257db2fec275e7856') in 0.000480 seconds
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 0
+========================================================================
+Received Prepare
+Caller must complete domain reload
+Begin MonoManager ReloadAssembly
+- Loaded All Assemblies, in  0.350 seconds
+Native extension for WindowsStandalone target not found
+Native extension for iOS target not found
+Native extension for Android target not found
+Mono: successfully reloaded assembly
+- Finished resetting the current domain, in  0.909 seconds
+Domain Reload Profiling: 1259ms
+	BeginReloadAssembly (121ms)
+		ExecutionOrderSort (0ms)
+		DisableScriptedObjects (8ms)
+		BackupInstance (0ms)
+		ReleaseScriptingObjects (0ms)
+		CreateAndSetChildDomain (27ms)
+	RebuildCommonClasses (22ms)
+	RebuildNativeTypeToScriptingClass (7ms)
+	initialDomainReloadingComplete (21ms)
+	LoadAllAssembliesAndSetupDomain (178ms)
+		LoadAssemblies (230ms)
+		RebuildTransferFunctionScriptingTraits (0ms)
+		AnalyzeDomain (11ms)
+			TypeCache.Refresh (5ms)
+				TypeCache.ScanAssembly (0ms)
+			ScanForSourceGeneratedMonoScriptInfo (0ms)
+			ResolveRequiredComponents (5ms)
+	FinalizeReload (910ms)
+		ReleaseScriptCaches (0ms)
+		RebuildScriptCaches (0ms)
+		SetupLoadedEditorAssemblies (580ms)
+			LogAssemblyErrors (0ms)
+			InitializePlatformSupportModulesInManaged (25ms)
+			SetLoadedEditorAssemblies (5ms)
+			RefreshPlugins (0ms)
+			BeforeProcessingInitializeOnLoad (96ms)
+			ProcessInitializeOnLoadAttributes (421ms)
+			ProcessInitializeOnLoadMethodAttributes (27ms)
+			AfterProcessingInitializeOnLoad (5ms)
+			EditorAssembliesLoaded (0ms)
+		ExecutionOrderSort2 (0ms)
+		AwakeInstancesAfterBackupRestoration (11ms)
+Refreshing native plugins compatible for Editor in 1.91 ms, found 4 plugins.
+Preloading 0 native plugins for Editor in 0.00 ms.
+Unloading 4111 Unused Serialized files (Serialized files now loaded: 0)
+Unloading 32 unused Assets / (0.7 MB). Loaded Objects now: 4674.
+Memory consumption went from 149.4 MB to 148.7 MB.
+Total: 2.936300 ms (FindLiveObjects: 0.233100 ms CreateObjectMapping: 0.112800 ms MarkObjects: 2.320900 ms  DeleteObjects: 0.268700 ms)
+
+Prepare: number of updated asset objects reloaded= 0
+AssetImportParameters requested are different than current active one (requested -> active):
+  custom:container-demuxer-ogg: 62fdf1f143b41e24485cea50d1cbac27 -> 
+  custom:scripting/monoscript/fileName/IFloatingTextMgr.cs: 9ab390bcc19b463abd48df2ecf7d37ee -> 
+  custom:video-codec-MediaFoundation-h265: 746d11721c4dcdbdad8f713fa42b33f4 -> 
+  custom:scripting/monoscript/fileName/FloatingTextPop.cs: b27f2bf58164e5a2cda7609a1c8eac14 -> 
+  custom:video-decoder-ogg-theora: a1e56fd34408186e4bbccfd4996cb3dc -> 
+  custom:scripting/monoscript/fileName/PooledFloatingText.cs: c0b2f1950940f8ccce7eacca6376fa3d -> 
+  custom:framework-win-MediaFoundation: 216162199b28c13a410421893ffa2e32 -> 
+  custom:scripting/monoscript/fileName/FTPool.cs: 7fd6d6a37de6c171a36d785362885743 -> 
+  custom:CustomObjectIndexerAttribute: 9a22284fe3817be447336de3de66b15e -> 
+  custom:container-demuxer-webm: 4f35f7cbe854078d1ac9338744f61a02 -> 
+  custom:scripting/monoscript/fileName/AudioPreferences.cs: a466af71204c4df4f4b1b2b47e7b7ee1 -> 
+  custom:container-muxer-webm: aa71ff27fc2769a1b78a27578f13a17b -> 
+  custom:scripting/monoscript/fileName/FloatingTextMgr.cs: 7b2178e42aae4e1d81ae96a92834bba3 -> 
+  custom:video-decoder-webm-vp8: 9c59270c3fd7afecdb556c50c9e8de78 -> 
+  custom:scripting/monoscript/fileName/VolumeRow.cs: 9968b4cbe60387fa9f5048b98bb9d1c4 -> 
+  custom:SearchIndexIgnoredProperties: e643bd26f0fe6173181afceb89e7c659 -> 
+  custom:AudioImporter_EditorPlatform: d09bf68614088b80899f8185d706f6e7 -> 
+  custom:scripting/monoscript/fileName/AudioContracts.cs: f84331f73134dc12f3cfb4d557beb712 -> 
+  custom:scripting/monoscript/fileName/FTConfig.cs: e209c5ae615d60fba502b19a5081927e -> 
+  custom:scripting/monoscript/fileName/PopupWindow.cs: ffcd59b56854eed64ca21fe4675dad72 -> 
+  custom:scripting/monoscript/fileName/FloatingTextFeedback.cs: d5cc868f42d7c53a3e13ec9c1930df46 -> 
+  custom:scripting/monoscript/fileName/SettingsPopup.cs: c3928914562e0cce2dc4dc1576d6bd01 -> 
+  custom:video-encoder-webm-vp8: eb34c28f22e8b96e1ab97ce403110664 -> 
+  custom:audio-decoder-ogg-vorbis: bf7c407c2cedff20999df2af8eb42d56 -> 
+  custom:scripting/monoscript/fileName/MusicPlayer.cs: a1261c674512306cf9f7968c97db9d9e -> 
+  custom:audio-encoder-webm-vorbis: bf7c407c2cedff20999df2af8eb42d56 -> 
+  custom:scripting/precompiled-assembly-types:Assembly-CSharp: 5d9ce5e44cbd8be83c99c1837a804188 -> 773a08ce9a2e7f3307c51c158cc21ecb
+========================================================================
+Received Prepare
+Caller must complete domain reload
+Begin MonoManager ReloadAssembly
+- Loaded All Assemblies, in  0.674 seconds
+Native extension for WindowsStandalone target not found
+Native extension for iOS target not found
+Native extension for Android target not found
+Mono: successfully reloaded assembly
+- Finished resetting the current domain, in 11.360 seconds
+Domain Reload Profiling: 12034ms
+	BeginReloadAssembly (164ms)
+		ExecutionOrderSort (0ms)
+		DisableScriptedObjects (19ms)
+		BackupInstance (0ms)
+		ReleaseScriptingObjects (0ms)
+		CreateAndSetChildDomain (48ms)
+	RebuildCommonClasses (27ms)
+	RebuildNativeTypeToScriptingClass (7ms)
+	initialDomainReloadingComplete (22ms)
+	LoadAllAssembliesAndSetupDomain (454ms)
+		LoadAssemblies (500ms)
+		RebuildTransferFunctionScriptingTraits (0ms)
+		AnalyzeDomain (24ms)
+			TypeCache.Refresh (9ms)
+				TypeCache.ScanAssembly (0ms)
+			ScanForSourceGeneratedMonoScriptInfo (8ms)
+			ResolveRequiredComponents (5ms)
+	FinalizeReload (11361ms)
+		ReleaseScriptCaches (0ms)
+		RebuildScriptCaches (0ms)
+		SetupLoadedEditorAssemblies (504ms)
+			LogAssemblyErrors (0ms)
+			InitializePlatformSupportModulesInManaged (22ms)
+			SetLoadedEditorAssemblies (5ms)
+			RefreshPlugins (0ms)
+			BeforeProcessingInitializeOnLoad (81ms)
+			ProcessInitializeOnLoadAttributes (368ms)
+			ProcessInitializeOnLoadMethodAttributes (23ms)
+			AfterProcessingInitializeOnLoad (5ms)
+			EditorAssembliesLoaded (0ms)
+		ExecutionOrderSort2 (0ms)
+		AwakeInstancesAfterBackupRestoration (9ms)
+Refreshing native plugins compatible for Editor in 1.70 ms, found 4 plugins.
+Preloading 0 native plugins for Editor in 0.00 ms.
+Unloading 4113 Unused Serialized files (Serialized files now loaded: 0)
+Unloading 32 unused Assets / (0.7 MB). Loaded Objects now: 4679.
+Memory consumption went from 149.7 MB to 149.0 MB.
+Total: 3.422500 ms (FindLiveObjects: 0.215400 ms CreateObjectMapping: 0.095800 ms MarkObjects: 2.817100 ms  DeleteObjects: 0.293200 ms)
+
+Prepare: number of updated asset objects reloaded= 0
+AssetImportParameters requested are different than current active one (requested -> active):
+  custom:container-demuxer-ogg: 62fdf1f143b41e24485cea50d1cbac27 -> 
+  custom:scripting/monoscript/fileName/IFloatingTextMgr.cs: 9ab390bcc19b463abd48df2ecf7d37ee -> 
+  custom:video-codec-MediaFoundation-h265: 746d11721c4dcdbdad8f713fa42b33f4 -> 
+  custom:scripting/monoscript/fileName/FloatingTextPop.cs: b27f2bf58164e5a2cda7609a1c8eac14 -> 
+  custom:video-decoder-ogg-theora: a1e56fd34408186e4bbccfd4996cb3dc -> 
+  custom:scripting/monoscript/fileName/PooledFloatingText.cs: c0b2f1950940f8ccce7eacca6376fa3d -> 
+  custom:framework-win-MediaFoundation: 216162199b28c13a410421893ffa2e32 -> 
+  custom:scripting/monoscript/fileName/FTPool.cs: 7fd6d6a37de6c171a36d785362885743 -> 
+  custom:CustomObjectIndexerAttribute: 9a22284fe3817be447336de3de66b15e -> 
+  custom:container-demuxer-webm: 4f35f7cbe854078d1ac9338744f61a02 -> 
+  custom:scripting/monoscript/fileName/AudioPreferences.cs: a466af71204c4df4f4b1b2b47e7b7ee1 -> 
+  custom:scripting/monoscript/fileName/ProjectCleanup.cs: 8efe3db08320c30b802481c938261b04 -> 
+  custom:container-muxer-webm: aa71ff27fc2769a1b78a27578f13a17b -> 
+  custom:scripting/monoscript/fileName/FloatingTextMgr.cs: 7b2178e42aae4e1d81ae96a92834bba3 -> 
+  custom:video-decoder-webm-vp8: 9c59270c3fd7afecdb556c50c9e8de78 -> 
+  custom:scripting/monoscript/fileName/VolumeRow.cs: 9968b4cbe60387fa9f5048b98bb9d1c4 -> 
+  custom:SearchIndexIgnoredProperties: e643bd26f0fe6173181afceb89e7c659 -> 
+  custom:AudioImporter_EditorPlatform: d09bf68614088b80899f8185d706f6e7 -> 
+  custom:scripting/monoscript/fileName/AudioContracts.cs: f84331f73134dc12f3cfb4d557beb712 -> 
+  custom:scripting/monoscript/fileName/FTConfig.cs: e209c5ae615d60fba502b19a5081927e -> 
+  custom:scripting/monoscript/fileName/PopupWindow.cs: ffcd59b56854eed64ca21fe4675dad72 -> 
+  custom:scripting/monoscript/fileName/FloatingTextFeedback.cs: d5cc868f42d7c53a3e13ec9c1930df46 -> 
+  custom:scripting/monoscript/fileName/SettingsPopup.cs: c3928914562e0cce2dc4dc1576d6bd01 -> 
+  custom:video-encoder-webm-vp8: eb34c28f22e8b96e1ab97ce403110664 -> 
+  custom:audio-decoder-ogg-vorbis: bf7c407c2cedff20999df2af8eb42d56 -> 
+  custom:scripting/monoscript/fileName/MusicPlayer.cs: a1261c674512306cf9f7968c97db9d9e -> 
+  custom:audio-encoder-webm-vorbis: bf7c407c2cedff20999df2af8eb42d56 -> 
+  custom:scripting/precompiled-assembly-types:Assembly-CSharp-Editor: 22630dec38968bf47fd4b8082876f26e -> 85e15c2dda0d3ec74dd2ab8e1292f2a5
+  custom:scripting/precompiled-assembly-types:Assembly-CSharp: 5d9ce5e44cbd8be83c99c1837a804188 -> 773a08ce9a2e7f3307c51c158cc21ecb
+========================================================================
+Received Prepare
+Caller must complete domain reload
+Begin MonoManager ReloadAssembly
+- Loaded All Assemblies, in  0.350 seconds
+Native extension for WindowsStandalone target not found
+Native extension for iOS target not found
+Native extension for Android target not found
+Mono: successfully reloaded assembly
+- Finished resetting the current domain, in  0.745 seconds
+Domain Reload Profiling: 1094ms
+	BeginReloadAssembly (124ms)
+		ExecutionOrderSort (0ms)
+		DisableScriptedObjects (8ms)
+		BackupInstance (0ms)
+		ReleaseScriptingObjects (0ms)
+		CreateAndSetChildDomain (26ms)
+	RebuildCommonClasses (21ms)
+	RebuildNativeTypeToScriptingClass (7ms)
+	initialDomainReloadingComplete (19ms)
+	LoadAllAssembliesAndSetupDomain (177ms)
+		LoadAssemblies (225ms)
+		RebuildTransferFunctionScriptingTraits (0ms)
+		AnalyzeDomain (20ms)
+			TypeCache.Refresh (7ms)
+				TypeCache.ScanAssembly (1ms)
+			ScanForSourceGeneratedMonoScriptInfo (7ms)
+			ResolveRequiredComponents (5ms)
+	FinalizeReload (745ms)
+		ReleaseScriptCaches (0ms)
+		RebuildScriptCaches (0ms)
+		SetupLoadedEditorAssemblies (462ms)
+			LogAssemblyErrors (0ms)
+			InitializePlatformSupportModulesInManaged (21ms)
+			SetLoadedEditorAssemblies (4ms)
+			RefreshPlugins (0ms)
+			BeforeProcessingInitializeOnLoad (76ms)
+			ProcessInitializeOnLoadAttributes (334ms)
+			ProcessInitializeOnLoadMethodAttributes (21ms)
+			AfterProcessingInitializeOnLoad (4ms)
+			EditorAssembliesLoaded (0ms)
+		ExecutionOrderSort2 (0ms)
+		AwakeInstancesAfterBackupRestoration (9ms)
+Refreshing native plugins compatible for Editor in 1.96 ms, found 4 plugins.
+Preloading 0 native plugins for Editor in 0.00 ms.
+Unloading 4113 Unused Serialized files (Serialized files now loaded: 0)
+Unloading 32 unused Assets / (0.7 MB). Loaded Objects now: 4683.
+Memory consumption went from 149.7 MB to 149.0 MB.
+Total: 2.624700 ms (FindLiveObjects: 0.185600 ms CreateObjectMapping: 0.088100 ms MarkObjects: 2.108200 ms  DeleteObjects: 0.242300 ms)
+
+Prepare: number of updated asset objects reloaded= 0
+AssetImportParameters requested are different than current active one (requested -> active):
+  custom:container-demuxer-ogg: 62fdf1f143b41e24485cea50d1cbac27 -> 
+  custom:scripting/monoscript/fileName/TestScript.cs: 02c8ae522b96989f5a65dfe960322091 -> 158978d61a4e17d0d12f30900b9c7f13
+  custom:scripting/monoscript/fileName/IFloatingTextMgr.cs: 9ab390bcc19b463abd48df2ecf7d37ee -> 
+  custom:video-codec-MediaFoundation-h265: 746d11721c4dcdbdad8f713fa42b33f4 -> 
+  custom:scripting/monoscript/fileName/FloatingTextPop.cs: b27f2bf58164e5a2cda7609a1c8eac14 -> 
+  custom:video-decoder-ogg-theora: a1e56fd34408186e4bbccfd4996cb3dc -> 
+  custom:scripting/monoscript/fileName/PooledFloatingText.cs: c0b2f1950940f8ccce7eacca6376fa3d -> 
+  custom:framework-win-MediaFoundation: 216162199b28c13a410421893ffa2e32 -> 
+  custom:scripting/monoscript/fileName/FTPool.cs: 7fd6d6a37de6c171a36d785362885743 -> 
+  custom:CustomObjectIndexerAttribute: 9a22284fe3817be447336de3de66b15e -> 
+  custom:container-demuxer-webm: 4f35f7cbe854078d1ac9338744f61a02 -> 
+  custom:scripting/monoscript/fileName/AudioPreferences.cs: a466af71204c4df4f4b1b2b47e7b7ee1 -> 
+  custom:scripting/monoscript/fileName/ProjectCleanup.cs: 8efe3db08320c30b802481c938261b04 -> 
+  custom:container-muxer-webm: aa71ff27fc2769a1b78a27578f13a17b -> 
+  custom:scripting/monoscript/fileName/FloatingTextMgr.cs: 7b2178e42aae4e1d81ae96a92834bba3 -> 
+  custom:video-decoder-webm-vp8: 9c59270c3fd7afecdb556c50c9e8de78 -> 
+  custom:scripting/monoscript/fileName/VolumeRow.cs: 9968b4cbe60387fa9f5048b98bb9d1c4 -> 
+  custom:SearchIndexIgnoredProperties: e643bd26f0fe6173181afceb89e7c659 -> 
+  custom:AudioImporter_EditorPlatform: d09bf68614088b80899f8185d706f6e7 -> 
+  custom:scripting/monoscript/fileName/AudioContracts.cs: f84331f73134dc12f3cfb4d557beb712 -> 
+  custom:scripting/monoscript/fileName/FTConfig.cs: e209c5ae615d60fba502b19a5081927e -> 
+  custom:scripting/monoscript/fileName/PopupWindow.cs: ffcd59b56854eed64ca21fe4675dad72 -> 
+  custom:scripting/monoscript/fileName/FloatingTextFeedback.cs: d5cc868f42d7c53a3e13ec9c1930df46 -> 
+  custom:scripting/monoscript/fileName/SettingsPopup.cs: c3928914562e0cce2dc4dc1576d6bd01 -> 
+  custom:video-encoder-webm-vp8: eb34c28f22e8b96e1ab97ce403110664 -> 
+  custom:audio-decoder-ogg-vorbis: bf7c407c2cedff20999df2af8eb42d56 -> 
+  custom:scripting/monoscript/fileName/MusicPlayer.cs: a1261c674512306cf9f7968c97db9d9e -> 
+  custom:audio-encoder-webm-vorbis: bf7c407c2cedff20999df2af8eb42d56 -> 
+  custom:scripting/precompiled-assembly-types:Assembly-CSharp-Editor: 22630dec38968bf47fd4b8082876f26e -> 85e15c2dda0d3ec74dd2ab8e1292f2a5
+  custom:scripting/precompiled-assembly-types:Assembly-CSharp: b22912f7ea5b9b8e8e20b8df66dd1cfb -> 773a08ce9a2e7f3307c51c158cc21ecb
+========================================================================
+Received Prepare
+Caller must complete domain reload
+Begin MonoManager ReloadAssembly
+- Loaded All Assemblies, in  0.352 seconds
+Native extension for WindowsStandalone target not found
+Native extension for iOS target not found
+Native extension for Android target not found
+Mono: successfully reloaded assembly
+- Finished resetting the current domain, in  0.768 seconds
+Domain Reload Profiling: 1118ms
+	BeginReloadAssembly (116ms)
+		ExecutionOrderSort (0ms)
+		DisableScriptedObjects (8ms)
+		BackupInstance (0ms)
+		ReleaseScriptingObjects (0ms)
+		CreateAndSetChildDomain (26ms)
+	RebuildCommonClasses (21ms)
+	RebuildNativeTypeToScriptingClass (7ms)
+	initialDomainReloadingComplete (21ms)
+	LoadAllAssembliesAndSetupDomain (184ms)
+		LoadAssemblies (223ms)
+		RebuildTransferFunctionScriptingTraits (0ms)
+		AnalyzeDomain (20ms)
+			TypeCache.Refresh (7ms)
+				TypeCache.ScanAssembly (1ms)
+			ScanForSourceGeneratedMonoScriptInfo (7ms)
+			ResolveRequiredComponents (4ms)
+	FinalizeReload (768ms)
+		ReleaseScriptCaches (0ms)
+		RebuildScriptCaches (0ms)
+		SetupLoadedEditorAssemblies (479ms)
+			LogAssemblyErrors (0ms)
+			InitializePlatformSupportModulesInManaged (21ms)
+			SetLoadedEditorAssemblies (4ms)
+			RefreshPlugins (0ms)
+			BeforeProcessingInitializeOnLoad (77ms)
+			ProcessInitializeOnLoadAttributes (348ms)
+			ProcessInitializeOnLoadMethodAttributes (24ms)
+			AfterProcessingInitializeOnLoad (5ms)
+			EditorAssembliesLoaded (0ms)
+		ExecutionOrderSort2 (0ms)
+		AwakeInstancesAfterBackupRestoration (9ms)
+Refreshing native plugins compatible for Editor in 1.47 ms, found 4 plugins.
+Preloading 0 native plugins for Editor in 0.00 ms.
+Unloading 4113 Unused Serialized files (Serialized files now loaded: 0)
+Unloading 32 unused Assets / (0.7 MB). Loaded Objects now: 4687.
+Memory consumption went from 149.7 MB to 149.0 MB.
+Total: 2.562500 ms (FindLiveObjects: 0.181500 ms CreateObjectMapping: 0.089100 ms MarkObjects: 2.063100 ms  DeleteObjects: 0.228400 ms)
+
+Prepare: number of updated asset objects reloaded= 0
+AssetImportParameters requested are different than current active one (requested -> active):
+  custom:container-demuxer-ogg: 62fdf1f143b41e24485cea50d1cbac27 -> 
+  custom:scripting/monoscript/fileName/TestScript.cs: 0c61910dc050fde82669f46f6b7b1140 -> 158978d61a4e17d0d12f30900b9c7f13
+  custom:scripting/monoscript/fileName/IFloatingTextMgr.cs: 9ab390bcc19b463abd48df2ecf7d37ee -> 
+  custom:video-codec-MediaFoundation-h265: 746d11721c4dcdbdad8f713fa42b33f4 -> 
+  custom:scripting/monoscript/fileName/FloatingTextPop.cs: b27f2bf58164e5a2cda7609a1c8eac14 -> 
+  custom:video-decoder-ogg-theora: a1e56fd34408186e4bbccfd4996cb3dc -> 
+  custom:scripting/monoscript/fileName/PooledFloatingText.cs: c0b2f1950940f8ccce7eacca6376fa3d -> 
+  custom:framework-win-MediaFoundation: 216162199b28c13a410421893ffa2e32 -> 
+  custom:scripting/monoscript/fileName/FTPool.cs: 7fd6d6a37de6c171a36d785362885743 -> 
+  custom:CustomObjectIndexerAttribute: 9a22284fe3817be447336de3de66b15e -> 
+  custom:container-demuxer-webm: 4f35f7cbe854078d1ac9338744f61a02 -> 
+  custom:scripting/monoscript/fileName/AudioPreferences.cs: a466af71204c4df4f4b1b2b47e7b7ee1 -> 
+  custom:scripting/monoscript/fileName/ProjectCleanup.cs: 8efe3db08320c30b802481c938261b04 -> 
+  custom:container-muxer-webm: aa71ff27fc2769a1b78a27578f13a17b -> 
+  custom:scripting/monoscript/fileName/FloatingTextMgr.cs: 7b2178e42aae4e1d81ae96a92834bba3 -> 
+  custom:video-decoder-webm-vp8: 9c59270c3fd7afecdb556c50c9e8de78 -> 
+  custom:scripting/monoscript/fileName/VolumeRow.cs: 9968b4cbe60387fa9f5048b98bb9d1c4 -> 
+  custom:SearchIndexIgnoredProperties: e643bd26f0fe6173181afceb89e7c659 -> 
+  custom:AudioImporter_EditorPlatform: d09bf68614088b80899f8185d706f6e7 -> 
+  custom:scripting/monoscript/fileName/AudioContracts.cs: f84331f73134dc12f3cfb4d557beb712 -> 
+  custom:scripting/monoscript/fileName/FTConfig.cs: e209c5ae615d60fba502b19a5081927e -> 
+  custom:scripting/monoscript/fileName/PopupWindow.cs: ffcd59b56854eed64ca21fe4675dad72 -> 
+  custom:scripting/monoscript/fileName/FloatingTextFeedback.cs: d5cc868f42d7c53a3e13ec9c1930df46 -> 
+  custom:scripting/monoscript/fileName/SettingsPopup.cs: c3928914562e0cce2dc4dc1576d6bd01 -> 
+  custom:video-encoder-webm-vp8: eb34c28f22e8b96e1ab97ce403110664 -> 
+  custom:audio-decoder-ogg-vorbis: bf7c407c2cedff20999df2af8eb42d56 -> 
+  custom:scripting/monoscript/fileName/MusicPlayer.cs: a1261c674512306cf9f7968c97db9d9e -> 
+  custom:audio-encoder-webm-vorbis: bf7c407c2cedff20999df2af8eb42d56 -> 
+  custom:scripting/precompiled-assembly-types:Assembly-CSharp-Editor: 22630dec38968bf47fd4b8082876f26e -> 85e15c2dda0d3ec74dd2ab8e1292f2a5
+  custom:scripting/precompiled-assembly-types:Assembly-CSharp: 4863c42300dc1e2c9d2dd11b5e389753 -> 773a08ce9a2e7f3307c51c158cc21ecb
+========================================================================
+Received Prepare
+Caller must complete domain reload
+Begin MonoManager ReloadAssembly
+- Loaded All Assemblies, in  0.358 seconds
+Native extension for WindowsStandalone target not found
+Native extension for iOS target not found
+Native extension for Android target not found
+Mono: successfully reloaded assembly
+- Finished resetting the current domain, in  0.749 seconds
+Domain Reload Profiling: 1106ms
+	BeginReloadAssembly (118ms)
+		ExecutionOrderSort (0ms)
+		DisableScriptedObjects (8ms)
+		BackupInstance (0ms)
+		ReleaseScriptingObjects (0ms)
+		CreateAndSetChildDomain (27ms)
+	RebuildCommonClasses (22ms)
+	RebuildNativeTypeToScriptingClass (7ms)
+	initialDomainReloadingComplete (20ms)
+	LoadAllAssembliesAndSetupDomain (190ms)
+		LoadAssemblies (229ms)
+		RebuildTransferFunctionScriptingTraits (0ms)
+		AnalyzeDomain (22ms)
+			TypeCache.Refresh (7ms)
+				TypeCache.ScanAssembly (0ms)
+			ScanForSourceGeneratedMonoScriptInfo (8ms)
+			ResolveRequiredComponents (5ms)
+	FinalizeReload (749ms)
+		ReleaseScriptCaches (0ms)
+		RebuildScriptCaches (0ms)
+		SetupLoadedEditorAssemblies (474ms)
+			LogAssemblyErrors (0ms)
+			InitializePlatformSupportModulesInManaged (20ms)
+			SetLoadedEditorAssemblies (5ms)
+			RefreshPlugins (0ms)
+			BeforeProcessingInitializeOnLoad (79ms)
+			ProcessInitializeOnLoadAttributes (345ms)
+			ProcessInitializeOnLoadMethodAttributes (22ms)
+			AfterProcessingInitializeOnLoad (4ms)
+			EditorAssembliesLoaded (0ms)
+		ExecutionOrderSort2 (0ms)
+		AwakeInstancesAfterBackupRestoration (9ms)
+Refreshing native plugins compatible for Editor in 1.49 ms, found 4 plugins.
+Preloading 0 native plugins for Editor in 0.00 ms.
+Unloading 4113 Unused Serialized files (Serialized files now loaded: 0)
+Unloading 32 unused Assets / (0.7 MB). Loaded Objects now: 4691.
+Memory consumption went from 149.7 MB to 149.0 MB.
+Total: 2.594100 ms (FindLiveObjects: 0.185700 ms CreateObjectMapping: 0.089700 ms MarkObjects: 2.083800 ms  DeleteObjects: 0.234200 ms)
+
+Prepare: number of updated asset objects reloaded= 0
+AssetImportParameters requested are different than current active one (requested -> active):
+  custom:container-demuxer-ogg: 62fdf1f143b41e24485cea50d1cbac27 -> 
+  custom:scripting/monoscript/fileName/TestScript.cs: 0c61910dc050fde82669f46f6b7b1140 -> 158978d61a4e17d0d12f30900b9c7f13
+  custom:scripting/monoscript/fileName/IFloatingTextMgr.cs: 9ab390bcc19b463abd48df2ecf7d37ee -> 
+  custom:video-codec-MediaFoundation-h265: 746d11721c4dcdbdad8f713fa42b33f4 -> 
+  custom:scripting/monoscript/fileName/FloatingTextPop.cs: b27f2bf58164e5a2cda7609a1c8eac14 -> 
+  custom:video-decoder-ogg-theora: a1e56fd34408186e4bbccfd4996cb3dc -> 
+  custom:scripting/monoscript/fileName/PooledFloatingText.cs: c0b2f1950940f8ccce7eacca6376fa3d -> 
+  custom:framework-win-MediaFoundation: 216162199b28c13a410421893ffa2e32 -> 
+  custom:scripting/monoscript/fileName/FTPool.cs: 7fd6d6a37de6c171a36d785362885743 -> 
+  custom:CustomObjectIndexerAttribute: 9a22284fe3817be447336de3de66b15e -> 
+  custom:container-demuxer-webm: 4f35f7cbe854078d1ac9338744f61a02 -> 
+  custom:scripting/monoscript/fileName/AudioPreferences.cs: a466af71204c4df4f4b1b2b47e7b7ee1 -> 
+  custom:scripting/monoscript/fileName/ProjectCleanup.cs: 8efe3db08320c30b802481c938261b04 -> 
+  custom:container-muxer-webm: aa71ff27fc2769a1b78a27578f13a17b -> 
+  custom:scripting/monoscript/fileName/FloatingTextMgr.cs: 7b2178e42aae4e1d81ae96a92834bba3 -> 
+  custom:video-decoder-webm-vp8: 9c59270c3fd7afecdb556c50c9e8de78 -> 
+  custom:scripting/monoscript/fileName/VolumeRow.cs: 9968b4cbe60387fa9f5048b98bb9d1c4 -> 
+  custom:SearchIndexIgnoredProperties: e643bd26f0fe6173181afceb89e7c659 -> 
+  custom:AudioImporter_EditorPlatform: d09bf68614088b80899f8185d706f6e7 -> 
+  custom:scripting/monoscript/fileName/AudioContracts.cs: f84331f73134dc12f3cfb4d557beb712 -> 
+  custom:scripting/monoscript/fileName/FTConfig.cs: e209c5ae615d60fba502b19a5081927e -> 
+  custom:scripting/monoscript/fileName/PopupWindow.cs: ffcd59b56854eed64ca21fe4675dad72 -> 
+  custom:scripting/monoscript/fileName/FloatingTextFeedback.cs: d5cc868f42d7c53a3e13ec9c1930df46 -> 
+  custom:scripting/monoscript/fileName/SettingsPopup.cs: c3928914562e0cce2dc4dc1576d6bd01 -> 
+  custom:video-encoder-webm-vp8: eb34c28f22e8b96e1ab97ce403110664 -> 
+  custom:audio-decoder-ogg-vorbis: bf7c407c2cedff20999df2af8eb42d56 -> 
+  custom:scripting/monoscript/fileName/MusicPlayer.cs: a1261c674512306cf9f7968c97db9d9e -> 
+  custom:audio-encoder-webm-vorbis: bf7c407c2cedff20999df2af8eb42d56 -> 
+  custom:scripting/precompiled-assembly-types:Assembly-CSharp-Editor: 22630dec38968bf47fd4b8082876f26e -> 85e15c2dda0d3ec74dd2ab8e1292f2a5
+  custom:scripting/precompiled-assembly-types:Assembly-CSharp: 4863c42300dc1e2c9d2dd11b5e389753 -> 773a08ce9a2e7f3307c51c158cc21ecb
+========================================================================
+Received Prepare
+Caller must complete domain reload
+Begin MonoManager ReloadAssembly
+- Loaded All Assemblies, in  0.358 seconds
+Native extension for WindowsStandalone target not found
+Native extension for iOS target not found
+Native extension for Android target not found
+Mono: successfully reloaded assembly
+- Finished resetting the current domain, in  0.797 seconds
+Domain Reload Profiling: 1154ms
+	BeginReloadAssembly (118ms)
+		ExecutionOrderSort (0ms)
+		DisableScriptedObjects (8ms)
+		BackupInstance (0ms)
+		ReleaseScriptingObjects (0ms)
+		CreateAndSetChildDomain (24ms)
+	RebuildCommonClasses (21ms)
+	RebuildNativeTypeToScriptingClass (7ms)
+	initialDomainReloadingComplete (21ms)
+	LoadAllAssembliesAndSetupDomain (189ms)
+		LoadAssemblies (231ms)
+		RebuildTransferFunctionScriptingTraits (0ms)
+		AnalyzeDomain (21ms)
+			TypeCache.Refresh (8ms)
+				TypeCache.ScanAssembly (1ms)
+			ScanForSourceGeneratedMonoScriptInfo (7ms)
+			ResolveRequiredComponents (5ms)
+	FinalizeReload (797ms)
+		ReleaseScriptCaches (0ms)
+		RebuildScriptCaches (0ms)
+		SetupLoadedEditorAssemblies (496ms)
+			LogAssemblyErrors (0ms)
+			InitializePlatformSupportModulesInManaged (21ms)
+			SetLoadedEditorAssemblies (4ms)
+			RefreshPlugins (0ms)
+			BeforeProcessingInitializeOnLoad (86ms)
+			ProcessInitializeOnLoadAttributes (359ms)
+			ProcessInitializeOnLoadMethodAttributes (22ms)
+			AfterProcessingInitializeOnLoad (4ms)
+			EditorAssembliesLoaded (0ms)
+		ExecutionOrderSort2 (0ms)
+		AwakeInstancesAfterBackupRestoration (8ms)
+Refreshing native plugins compatible for Editor in 1.49 ms, found 4 plugins.
+Preloading 0 native plugins for Editor in 0.00 ms.
+Unloading 4111 Unused Serialized files (Serialized files now loaded: 0)
+Unloading 33 unused Assets / (0.7 MB). Loaded Objects now: 4694.
+Memory consumption went from 149.7 MB to 148.9 MB.
+Total: 2.696200 ms (FindLiveObjects: 0.203000 ms CreateObjectMapping: 0.092200 ms MarkObjects: 2.125800 ms  DeleteObjects: 0.274000 ms)
+
+Prepare: number of updated asset objects reloaded= 0
+AssetImportParameters requested are different than current active one (requested -> active):
+  custom:scripting/monoscript/fileName/PositionMatrixScriptableObject.cs: fdc372dca173ef6f3aa3ed6bf39c2e96 -> e2c19c7b28e0cd50ad9b446c38aeaa7e
+  custom:container-demuxer-ogg: 62fdf1f143b41e24485cea50d1cbac27 -> 
+  custom:scripting/monoscript/fileName/TestScript.cs: 0c61910dc050fde82669f46f6b7b1140 -> 158978d61a4e17d0d12f30900b9c7f13
+  custom:scripting/monoscript/fileName/ButtonController.cs: c4b30262122bdaca0518bba3c3567aff -> 49ed66e17e28474020ea64357a046f1c
+  custom:scripting/monoscript/fileName/IFloatingTextMgr.cs: 9ab390bcc19b463abd48df2ecf7d37ee -> 
+  custom:video-codec-MediaFoundation-h265: 746d11721c4dcdbdad8f713fa42b33f4 -> 
+  custom:scripting/monoscript/fileName/BallAttributeScriptableObject.cs: 09e70190afc7543583aa661bb5425c02 -> 3f6e3f20497d278d0d7b6f05a6e3afcb
+  custom:scripting/monoscript/fileName/SoundController.cs: ac8812d535d3b87fb76f0d9765541f4f -> 336a9494f46a59e4c974300a82291fb6
+  custom:scripting/monoscript/fileName/FloatingTextPop.cs: b27f2bf58164e5a2cda7609a1c8eac14 -> 
+  custom:video-decoder-ogg-theora: a1e56fd34408186e4bbccfd4996cb3dc -> 
+  custom:scripting/monoscript/fileName/PooledFloatingText.cs: c0b2f1950940f8ccce7eacca6376fa3d -> 
+  custom:scripting/monoscript/fileName/BallController.cs: 44441e984e22abd6eb3c44f80d41f4ff -> 8b2843f8e95c9276f203892e4a3e84a7
+  custom:framework-win-MediaFoundation: 216162199b28c13a410421893ffa2e32 -> 
+  custom:scripting/monoscript/fileName/FTPool.cs: 7fd6d6a37de6c171a36d785362885743 -> 
+  custom:scripting/monoscript/fileName/GlobalData.cs: 0eb171f35fb08f10333c21e65c9a3a7c -> c2806fd7cc1b64dffff10114dd643108
+  custom:CustomObjectIndexerAttribute: 9a22284fe3817be447336de3de66b15e -> 
+  custom:container-demuxer-webm: 4f35f7cbe854078d1ac9338744f61a02 -> 
+  custom:scripting/monoscript/fileName/AudioPreferences.cs: a466af71204c4df4f4b1b2b47e7b7ee1 -> 
+  custom:scripting/monoscript/fileName/ProjectCleanup.cs: 8efe3db08320c30b802481c938261b04 -> 
+  custom:scripting/monoscript/fileName/Singleton.cs: d81fe1a86eaaaaa888ee50e17a01544a -> 8f6297df34271fdb1ce2d9607ec6261d
+  custom:container-muxer-webm: aa71ff27fc2769a1b78a27578f13a17b -> 
+  custom:scripting/monoscript/fileName/BallAttribute.cs: f2a65c1d593907ec0d501cebf26f521b -> 5a7167c1291bfd5bbc33e71c3570ad8e
+  custom:scripting/monoscript/fileName/FloatingTextMgr.cs: 7b2178e42aae4e1d81ae96a92834bba3 -> 
+  custom:video-decoder-webm-vp8: 9c59270c3fd7afecdb556c50c9e8de78 -> 
+  custom:scripting/monoscript/fileName/ButtonMatrix.cs: 28c34cf2f0607e9e8446d09bf43c90c1 -> fda783f76986989ac855931a5be6b955
+  custom:scripting/monoscript/fileName/VolumeRow.cs: 9968b4cbe60387fa9f5048b98bb9d1c4 -> 
+  custom:SearchIndexIgnoredProperties: e643bd26f0fe6173181afceb89e7c659 -> 
+  custom:AudioImporter_EditorPlatform: d09bf68614088b80899f8185d706f6e7 -> 
+  custom:scripting/monoscript/fileName/AudioContracts.cs: f84331f73134dc12f3cfb4d557beb712 -> 
+  custom:scripting/monoscript/fileName/FTConfig.cs: e209c5ae615d60fba502b19a5081927e -> 
+  custom:scripting/monoscript/fileName/MySampleScriptableObject.cs: c6c6343c270e96a630396c28fda21692 -> 587ad8913570b9c415d9cc7434325919
+  custom:scripting/monoscript/fileName/PopupWindow.cs: ffcd59b56854eed64ca21fe4675dad72 -> 
+  custom:scripting/monoscript/fileName/BallMatrix.cs: 53fd2151acbe4cc608e5a8430f89b5dc -> 85e110210a0a15de16d3a918c2bd0f96
+  custom:scripting/monoscript/fileName/FloatingTextFeedback.cs: d5cc868f42d7c53a3e13ec9c1930df46 -> 
+  custom:scripting/monoscript/fileName/SettingsPopup.cs: c3928914562e0cce2dc4dc1576d6bd01 -> 
+  custom:video-encoder-webm-vp8: eb34c28f22e8b96e1ab97ce403110664 -> 
+  custom:audio-decoder-ogg-vorbis: bf7c407c2cedff20999df2af8eb42d56 -> 
+  custom:scripting/monoscript/fileName/MusicPlayer.cs: a1261c674512306cf9f7968c97db9d9e -> 
+  custom:scripting/monoscript/fileName/PositionMatrix.cs: c0017a43a28cf4abf5de1a77669c77f2 -> 4b39ad641bcee33ab0e9686d3a79abe9
+  custom:scripting/monoscript/fileName/Matrix9x9.cs: ad529fd74d447b95b7d49667d90e1cf7 -> 28bf637388ed1c4c54d3572f30d86473
+  custom:audio-encoder-webm-vorbis: bf7c407c2cedff20999df2af8eb42d56 -> 
+  custom:scripting/monoscript/fileName/ButtonAttribute.cs: 9d4e91c7a6995bc09949281d06b44a8c -> 11a3525cf65944887210c2f88278d73f
+  custom:scripting/precompiled-assembly-types:Assembly-CSharp: 5104bc49818e3b9fca81b4118a26751b -> 773a08ce9a2e7f3307c51c158cc21ecb
+========================================================================
+Received Prepare
+Caller must complete domain reload
+Begin MonoManager ReloadAssembly
+- Loaded All Assemblies, in  0.353 seconds
+Native extension for WindowsStandalone target not found
+Native extension for iOS target not found
+Native extension for Android target not found
+Mono: successfully reloaded assembly
+- Finished resetting the current domain, in  0.754 seconds
+Domain Reload Profiling: 1106ms
+	BeginReloadAssembly (121ms)
+		ExecutionOrderSort (0ms)
+		DisableScriptedObjects (9ms)
+		BackupInstance (0ms)
+		ReleaseScriptingObjects (0ms)
+		CreateAndSetChildDomain (25ms)
+	RebuildCommonClasses (21ms)
+	RebuildNativeTypeToScriptingClass (7ms)
+	initialDomainReloadingComplete (19ms)
+	LoadAllAssembliesAndSetupDomain (184ms)
+		LoadAssemblies (228ms)
+		RebuildTransferFunctionScriptingTraits (0ms)
+		AnalyzeDomain (20ms)
+			TypeCache.Refresh (7ms)
+				TypeCache.ScanAssembly (0ms)
+			ScanForSourceGeneratedMonoScriptInfo (7ms)
+			ResolveRequiredComponents (5ms)
+	FinalizeReload (754ms)
+		ReleaseScriptCaches (0ms)
+		RebuildScriptCaches (0ms)
+		SetupLoadedEditorAssemblies (483ms)
+			LogAssemblyErrors (0ms)
+			InitializePlatformSupportModulesInManaged (20ms)
+			SetLoadedEditorAssemblies (4ms)
+			RefreshPlugins (0ms)
+			BeforeProcessingInitializeOnLoad (84ms)
+			ProcessInitializeOnLoadAttributes (349ms)
+			ProcessInitializeOnLoadMethodAttributes (21ms)
+			AfterProcessingInitializeOnLoad (4ms)
+			EditorAssembliesLoaded (0ms)
+		ExecutionOrderSort2 (0ms)
+		AwakeInstancesAfterBackupRestoration (9ms)
+Refreshing native plugins compatible for Editor in 1.60 ms, found 4 plugins.
+Preloading 0 native plugins for Editor in 0.00 ms.
+Unloading 4112 Unused Serialized files (Serialized files now loaded: 0)
+Unloading 32 unused Assets / (0.7 MB). Loaded Objects now: 4699.
+Memory consumption went from 149.7 MB to 149.0 MB.
+Total: 2.528700 ms (FindLiveObjects: 0.183400 ms CreateObjectMapping: 0.080200 ms MarkObjects: 2.030100 ms  DeleteObjects: 0.234400 ms)
+
+Prepare: number of updated asset objects reloaded= 0
+AssetImportParameters requested are different than current active one (requested -> active):
+  custom:scripting/monoscript/fileName/PositionMatrixScriptableObject.cs: fdc372dca173ef6f3aa3ed6bf39c2e96 -> e2c19c7b28e0cd50ad9b446c38aeaa7e
+  custom:container-demuxer-ogg: 62fdf1f143b41e24485cea50d1cbac27 -> 
+  custom:scripting/monoscript/fileName/TestScript.cs: 0c61910dc050fde82669f46f6b7b1140 -> 158978d61a4e17d0d12f30900b9c7f13
+  custom:scripting/monoscript/fileName/ButtonController.cs: c4b30262122bdaca0518bba3c3567aff -> 49ed66e17e28474020ea64357a046f1c
+  custom:scripting/monoscript/fileName/IFloatingTextMgr.cs: 9ab390bcc19b463abd48df2ecf7d37ee -> 
+  custom:scripting/monoscript/fileName/PresentationGrouping.cs: e711835f6f8786d2150c799ccbc7209f -> 
+  custom:video-codec-MediaFoundation-h265: 746d11721c4dcdbdad8f713fa42b33f4 -> 
+  custom:scripting/monoscript/fileName/BallAttributeScriptableObject.cs: 09e70190afc7543583aa661bb5425c02 -> 3f6e3f20497d278d0d7b6f05a6e3afcb
+  custom:scripting/monoscript/fileName/SoundController.cs: ac8812d535d3b87fb76f0d9765541f4f -> 336a9494f46a59e4c974300a82291fb6
+  custom:scripting/monoscript/fileName/FloatingTextPop.cs: b27f2bf58164e5a2cda7609a1c8eac14 -> 
+  custom:video-decoder-ogg-theora: a1e56fd34408186e4bbccfd4996cb3dc -> 
+  custom:scripting/monoscript/fileName/PooledFloatingText.cs: c0b2f1950940f8ccce7eacca6376fa3d -> 
+  custom:scripting/monoscript/fileName/BallController.cs: 44441e984e22abd6eb3c44f80d41f4ff -> 8b2843f8e95c9276f203892e4a3e84a7
+  custom:framework-win-MediaFoundation: 216162199b28c13a410421893ffa2e32 -> 
+  custom:scripting/monoscript/fileName/FTPool.cs: 7fd6d6a37de6c171a36d785362885743 -> 
+  custom:scripting/monoscript/fileName/GlobalData.cs: 0eb171f35fb08f10333c21e65c9a3a7c -> c2806fd7cc1b64dffff10114dd643108
+  custom:CustomObjectIndexerAttribute: 9a22284fe3817be447336de3de66b15e -> 
+  custom:container-demuxer-webm: 4f35f7cbe854078d1ac9338744f61a02 -> 
+  custom:scripting/monoscript/fileName/AudioPreferences.cs: a466af71204c4df4f4b1b2b47e7b7ee1 -> 
+  custom:scripting/monoscript/fileName/ProjectCleanup.cs: 8efe3db08320c30b802481c938261b04 -> 
+  custom:scripting/monoscript/fileName/Singleton.cs: d81fe1a86eaaaaa888ee50e17a01544a -> 8f6297df34271fdb1ce2d9607ec6261d
+  custom:container-muxer-webm: aa71ff27fc2769a1b78a27578f13a17b -> 
+  custom:scripting/monoscript/fileName/BallAttribute.cs: f2a65c1d593907ec0d501cebf26f521b -> 5a7167c1291bfd5bbc33e71c3570ad8e
+  custom:scripting/monoscript/fileName/FloatingTextMgr.cs: 7b2178e42aae4e1d81ae96a92834bba3 -> 
+  custom:video-decoder-webm-vp8: 9c59270c3fd7afecdb556c50c9e8de78 -> 
+  custom:scripting/monoscript/fileName/ButtonMatrix.cs: 28c34cf2f0607e9e8446d09bf43c90c1 -> fda783f76986989ac855931a5be6b955
+  custom:scripting/monoscript/fileName/VolumeRow.cs: 9968b4cbe60387fa9f5048b98bb9d1c4 -> 
+  custom:SearchIndexIgnoredProperties: e643bd26f0fe6173181afceb89e7c659 -> 
+  custom:AudioImporter_EditorPlatform: d09bf68614088b80899f8185d706f6e7 -> 
+  custom:scripting/monoscript/fileName/AudioContracts.cs: f84331f73134dc12f3cfb4d557beb712 -> 
+  custom:scripting/monoscript/fileName/FTConfig.cs: e209c5ae615d60fba502b19a5081927e -> 
+  custom:scripting/monoscript/fileName/MySampleScriptableObject.cs: c6c6343c270e96a630396c28fda21692 -> 587ad8913570b9c415d9cc7434325919
+  custom:scripting/monoscript/fileName/PopupWindow.cs: ffcd59b56854eed64ca21fe4675dad72 -> 
+  custom:scripting/monoscript/fileName/BallMatrix.cs: 53fd2151acbe4cc608e5a8430f89b5dc -> 85e110210a0a15de16d3a918c2bd0f96
+  custom:scripting/monoscript/fileName/FloatingTextFeedback.cs: d5cc868f42d7c53a3e13ec9c1930df46 -> 
+  custom:scripting/monoscript/fileName/SettingsPopup.cs: c3928914562e0cce2dc4dc1576d6bd01 -> 
+  custom:video-encoder-webm-vp8: eb34c28f22e8b96e1ab97ce403110664 -> 
+  custom:audio-decoder-ogg-vorbis: bf7c407c2cedff20999df2af8eb42d56 -> 
+  custom:scripting/monoscript/fileName/MusicPlayer.cs: a1261c674512306cf9f7968c97db9d9e -> 
+  custom:scripting/monoscript/fileName/PositionMatrix.cs: c0017a43a28cf4abf5de1a77669c77f2 -> 4b39ad641bcee33ab0e9686d3a79abe9
+  custom:scripting/monoscript/fileName/Matrix9x9.cs: ad529fd74d447b95b7d49667d90e1cf7 -> 28bf637388ed1c4c54d3572f30d86473
+  custom:audio-encoder-webm-vorbis: bf7c407c2cedff20999df2af8eb42d56 -> 
+  custom:scripting/precompiled-assembly-types:Assembly-CSharp-Editor: 49437fbfff987d56c727261f427c3b0d -> 85e15c2dda0d3ec74dd2ab8e1292f2a5
+  custom:scripting/monoscript/fileName/ButtonAttribute.cs: 9d4e91c7a6995bc09949281d06b44a8c -> 11a3525cf65944887210c2f88278d73f
+  custom:scripting/precompiled-assembly-types:Assembly-CSharp: 5104bc49818e3b9fca81b4118a26751b -> 773a08ce9a2e7f3307c51c158cc21ecb
+========================================================================
+Received Prepare
+Caller must complete domain reload
+Begin MonoManager ReloadAssembly
+- Loaded All Assemblies, in  0.347 seconds
+Native extension for WindowsStandalone target not found
+Native extension for iOS target not found
+Native extension for Android target not found
+Mono: successfully reloaded assembly
+- Finished resetting the current domain, in  0.776 seconds
+Domain Reload Profiling: 1122ms
+	BeginReloadAssembly (116ms)
+		ExecutionOrderSort (0ms)
+		DisableScriptedObjects (8ms)
+		BackupInstance (0ms)
+		ReleaseScriptingObjects (0ms)
+		CreateAndSetChildDomain (25ms)
+	RebuildCommonClasses (21ms)
+	RebuildNativeTypeToScriptingClass (7ms)
+	initialDomainReloadingComplete (21ms)
+	LoadAllAssembliesAndSetupDomain (181ms)
+		LoadAssemblies (220ms)
+		RebuildTransferFunctionScriptingTraits (0ms)
+		AnalyzeDomain (20ms)
+			TypeCache.Refresh (8ms)
+				TypeCache.ScanAssembly (1ms)
+			ScanForSourceGeneratedMonoScriptInfo (7ms)
+			ResolveRequiredComponents (5ms)
+	FinalizeReload (776ms)
+		ReleaseScriptCaches (0ms)
+		RebuildScriptCaches (0ms)
+		SetupLoadedEditorAssemblies (479ms)
+			LogAssemblyErrors (0ms)
+			InitializePlatformSupportModulesInManaged (20ms)
+			SetLoadedEditorAssemblies (5ms)
+			RefreshPlugins (0ms)
+			BeforeProcessingInitializeOnLoad (79ms)
+			ProcessInitializeOnLoadAttributes (346ms)
+			ProcessInitializeOnLoadMethodAttributes (24ms)
+			AfterProcessingInitializeOnLoad (5ms)
+			EditorAssembliesLoaded (0ms)
+		ExecutionOrderSort2 (0ms)
+		AwakeInstancesAfterBackupRestoration (10ms)
+Refreshing native plugins compatible for Editor in 1.53 ms, found 4 plugins.
+Preloading 0 native plugins for Editor in 0.00 ms.
+Unloading 4111 Unused Serialized files (Serialized files now loaded: 0)
+Unloading 32 unused Assets / (0.7 MB). Loaded Objects now: 4703.
+Memory consumption went from 149.7 MB to 149.0 MB.
+Total: 2.689100 ms (FindLiveObjects: 0.206700 ms CreateObjectMapping: 0.092800 ms MarkObjects: 2.139700 ms  DeleteObjects: 0.249000 ms)
+
+Prepare: number of updated asset objects reloaded= 0
+AssetImportParameters requested are different than current active one (requested -> active):
+  custom:scripting/monoscript/fileName/PositionMatrixScriptableObject.cs: fdc372dca173ef6f3aa3ed6bf39c2e96 -> e2c19c7b28e0cd50ad9b446c38aeaa7e
+  custom:container-demuxer-ogg: 62fdf1f143b41e24485cea50d1cbac27 -> 
+  custom:scripting/monoscript/fileName/TestScript.cs: 0c61910dc050fde82669f46f6b7b1140 -> 158978d61a4e17d0d12f30900b9c7f13
+  custom:scripting/monoscript/fileName/ButtonController.cs: c4b30262122bdaca0518bba3c3567aff -> 49ed66e17e28474020ea64357a046f1c
+  custom:scripting/monoscript/fileName/IFloatingTextMgr.cs: 9ab390bcc19b463abd48df2ecf7d37ee -> 
+  custom:scripting/monoscript/fileName/PresentationGrouping.cs: e711835f6f8786d2150c799ccbc7209f -> 
+  custom:scripting/monoscript/fileName/Popup.cs: 85e2d95feffd188626ee36d14b9eb26f -> de61eb2630194d2418a7bff157748055
+  custom:video-codec-MediaFoundation-h265: 746d11721c4dcdbdad8f713fa42b33f4 -> 
+  custom:scripting/monoscript/fileName/BallAttributeScriptableObject.cs: 09e70190afc7543583aa661bb5425c02 -> 3f6e3f20497d278d0d7b6f05a6e3afcb
+  custom:scripting/monoscript/fileName/SoundController.cs: 5fe8d6b49c3a6a93a6e37ad3da5fe057 -> 336a9494f46a59e4c974300a82291fb6
+  custom:scripting/monoscript/fileName/FloatingTextPop.cs: 3e2526c467c31d25d3df190ef70f7bcb -> 
+  custom:video-decoder-ogg-theora: a1e56fd34408186e4bbccfd4996cb3dc -> 
+  custom:scripting/monoscript/fileName/PooledFloatingText.cs: c0b2f1950940f8ccce7eacca6376fa3d -> 
+  custom:scripting/monoscript/fileName/BallController.cs: 44441e984e22abd6eb3c44f80d41f4ff -> 8b2843f8e95c9276f203892e4a3e84a7
+  custom:framework-win-MediaFoundation: 216162199b28c13a410421893ffa2e32 -> 
+  custom:scripting/monoscript/fileName/FTPool.cs: 7fd6d6a37de6c171a36d785362885743 -> 
+  custom:scripting/monoscript/fileName/GlobalData.cs: 0eb171f35fb08f10333c21e65c9a3a7c -> c2806fd7cc1b64dffff10114dd643108
+  custom:scripting/monoscript/fileName/UiFactory.cs: 5939de2d16f4f45949d18bf9371cd887 -> 49fedce2fbac0dd2e54ed9dd57785948
+  custom:scripting/monoscript/fileName/SplashScreen.cs: 33e4914d90f266ce2cc76d6481156987 -> 96fe113cf5d138ef0ad1e0ba66115d39
+  custom:CustomObjectIndexerAttribute: 9a22284fe3817be447336de3de66b15e -> 
+  custom:container-demuxer-webm: 4f35f7cbe854078d1ac9338744f61a02 -> 
+  custom:scripting/monoscript/fileName/Easing.cs: 7a25df9f3484a2e832c4572b4d52a4e9 -> d30e87f9a3a92ec05e0b2aa30fc46c55
+  custom:scripting/monoscript/fileName/AudioPreferences.cs: a466af71204c4df4f4b1b2b47e7b7ee1 -> 
+  custom:scripting/monoscript/fileName/ProjectCleanup.cs: 8efe3db08320c30b802481c938261b04 -> 
+  custom:scripting/monoscript/fileName/Singleton.cs: d81fe1a86eaaaaa888ee50e17a01544a -> 8f6297df34271fdb1ce2d9607ec6261d
+  custom:container-muxer-webm: aa71ff27fc2769a1b78a27578f13a17b -> 
+  custom:scripting/monoscript/fileName/BallAttribute.cs: f2a65c1d593907ec0d501cebf26f521b -> 5a7167c1291bfd5bbc33e71c3570ad8e
+  custom:scripting/monoscript/fileName/FloatingTextMgr.cs: 7b2178e42aae4e1d81ae96a92834bba3 -> 
+  custom:video-decoder-webm-vp8: 9c59270c3fd7afecdb556c50c9e8de78 -> 
+  custom:scripting/monoscript/fileName/GameHud.cs: 3425fe8dffe1bb8406b33fd2bfd3786b -> 53aef5a1077f742b68463f952500fd83
+  custom:scripting/monoscript/fileName/ButtonMatrix.cs: 28c34cf2f0607e9e8446d09bf43c90c1 -> fda783f76986989ac855931a5be6b955
+  custom:scripting/monoscript/fileName/VolumeRow.cs: 4f6907e859762b98f0a327694cf76c04 -> 
+  custom:SearchIndexIgnoredProperties: e643bd26f0fe6173181afceb89e7c659 -> 
+  custom:AudioImporter_EditorPlatform: d09bf68614088b80899f8185d706f6e7 -> 
+  custom:scripting/monoscript/fileName/AudioContracts.cs: 81a9339dcfa7fb5970c386c0ccafc94e -> 
+  custom:scripting/monoscript/fileName/FTConfig.cs: e209c5ae615d60fba502b19a5081927e -> 
+  custom:scripting/monoscript/fileName/MySampleScriptableObject.cs: c6c6343c270e96a630396c28fda21692 -> 587ad8913570b9c415d9cc7434325919
+  custom:scripting/monoscript/fileName/PopupWindow.cs: 93aeddcc86880d4c7657ddd41d398a42 -> 
+  custom:scripting/monoscript/fileName/UiTheme.cs: 6487c054defb2f86312ab188eb24e219 -> 145d93398e0bf93375d4934c11147565
+  custom:scripting/monoscript/fileName/BallMatrix.cs: 53fd2151acbe4cc608e5a8430f89b5dc -> 85e110210a0a15de16d3a918c2bd0f96
+  custom:scripting/monoscript/fileName/FloatingTextFeedback.cs: 58edf262c2648a834f85c8c97b49559a -> 
+  custom:scripting/monoscript/fileName/SettingsPopup.cs: 1120fdae2f9f06452f04773872b8b354 -> 
+  custom:video-encoder-webm-vp8: eb34c28f22e8b96e1ab97ce403110664 -> 
+  custom:audio-decoder-ogg-vorbis: bf7c407c2cedff20999df2af8eb42d56 -> 
+  custom:scripting/monoscript/fileName/MusicPlayer.cs: 2b573acdd845b0c2648a8558aba89a0f -> 
+  custom:scripting/monoscript/fileName/PositionMatrix.cs: c0017a43a28cf4abf5de1a77669c77f2 -> 4b39ad641bcee33ab0e9686d3a79abe9
+  custom:scripting/monoscript/fileName/Matrix9x9.cs: ad529fd74d447b95b7d49667d90e1cf7 -> 28bf637388ed1c4c54d3572f30d86473
+  custom:audio-encoder-webm-vorbis: bf7c407c2cedff20999df2af8eb42d56 -> 
+  custom:scripting/monoscript/fileName/ButtonAttribute.cs: 9d4e91c7a6995bc09949281d06b44a8c -> 11a3525cf65944887210c2f88278d73f
+  custom:scripting/precompiled-assembly-types:Assembly-CSharp: bb93990f3c1e5115859cb839251217f7 -> 773a08ce9a2e7f3307c51c158cc21ecb
+========================================================================
+Received Import Request.
+  Time since last request: 5242.544820 seconds.
+  path: Assets/Resources
+  artifactKey: Guid(15cdd9d684c99fb4cb75c99ebb470e45) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Resources using Guid(15cdd9d684c99fb4cb75c99ebb470e45) Importer(815301076,1909f56bfc062723c751e8b465ee728b) [PhysX] Initialized MultithreadedTaskDispatcher with 20 workers.
+ -> (artifact id: '545f3fc27562fffcd5c2f8667dd62eca') in 0.002178 seconds
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 0
+========================================================================
+Received Import Request.
+  Time since last request: 1.552616 seconds.
+  path: Assets/Animation
+  artifactKey: Guid(1e4ba2ee6c6f90b4aa8432dda9bc1960) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Animation using Guid(1e4ba2ee6c6f90b4aa8432dda9bc1960) Importer(815301076,1909f56bfc062723c751e8b465ee728b) [PhysX] Initialized MultithreadedTaskDispatcher with 20 workers.
+ -> (artifact id: '0aef9d77e8b25179728f77b373231daf') in 0.000428 seconds
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 0
+========================================================================
+Received Import Request.
+  Time since last request: 5.189023 seconds.
+  path: Assets/Sprite
+  artifactKey: Guid(98b056af9deeafa43b380c897f6aa613) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Sprite using Guid(98b056af9deeafa43b380c897f6aa613) Importer(815301076,1909f56bfc062723c751e8b465ee728b) [PhysX] Initialized MultithreadedTaskDispatcher with 20 workers.
+ -> (artifact id: 'ab7e13d1d4322c48f7755f31ec6bd89a') in 0.000367 seconds
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 0
+========================================================================
+Received Import Request.
+  Time since last request: 2.933389 seconds.
+  path: Assets/Prefab
+  artifactKey: Guid(8be3cadb131db2a40936545e493b4637) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Prefab using Guid(8be3cadb131db2a40936545e493b4637) Importer(815301076,1909f56bfc062723c751e8b465ee728b) [PhysX] Initialized MultithreadedTaskDispatcher with 20 workers.
+ -> (artifact id: 'f0b2570b2122319ba5f6a8392c52a21a') in 0.000381 seconds
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 0
+========================================================================
+Received Import Request.
+  Time since last request: 5.198126 seconds.
+  path: Assets/Resources/Prefabs
+  artifactKey: Guid(8be3cadb131db2a40936545e493b4637) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Resources/Prefabs using Guid(8be3cadb131db2a40936545e493b4637) Importer(815301076,1909f56bfc062723c751e8b465ee728b) [PhysX] Initialized MultithreadedTaskDispatcher with 20 workers.
+ -> (artifact id: 'f12a057c8d674cc5f22ef8a6edfab03f') in 0.000543 seconds
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 0
+========================================================================
+Received Prepare
+Caller must complete domain reload
+Begin MonoManager ReloadAssembly
+- Loaded All Assemblies, in  0.341 seconds
+Native extension for WindowsStandalone target not found
+Native extension for iOS target not found
+Native extension for Android target not found
+Mono: successfully reloaded assembly
+- Finished resetting the current domain, in  0.882 seconds
+Domain Reload Profiling: 1222ms
+	BeginReloadAssembly (119ms)
+		ExecutionOrderSort (0ms)
+		DisableScriptedObjects (8ms)
+		BackupInstance (0ms)
+		ReleaseScriptingObjects (0ms)
+		CreateAndSetChildDomain (27ms)
+	RebuildCommonClasses (22ms)
+	RebuildNativeTypeToScriptingClass (7ms)
+	initialDomainReloadingComplete (19ms)
+	LoadAllAssembliesAndSetupDomain (172ms)
+		LoadAssemblies (222ms)
+		RebuildTransferFunctionScriptingTraits (0ms)
+		AnalyzeDomain (10ms)
+			TypeCache.Refresh (4ms)
+				TypeCache.ScanAssembly (0ms)
+			ScanForSourceGeneratedMonoScriptInfo (0ms)
+			ResolveRequiredComponents (4ms)
+	FinalizeReload (882ms)
+		ReleaseScriptCaches (0ms)
+		RebuildScriptCaches (0ms)
+		SetupLoadedEditorAssemblies (558ms)
+			LogAssemblyErrors (0ms)
+			InitializePlatformSupportModulesInManaged (26ms)
+			SetLoadedEditorAssemblies (5ms)
+			RefreshPlugins (0ms)
+			BeforeProcessingInitializeOnLoad (90ms)
+			ProcessInitializeOnLoadAttributes (406ms)
+			ProcessInitializeOnLoadMethodAttributes (27ms)
+			AfterProcessingInitializeOnLoad (5ms)
+			EditorAssembliesLoaded (0ms)
+		ExecutionOrderSort2 (0ms)
+		AwakeInstancesAfterBackupRestoration (10ms)
+Refreshing native plugins compatible for Editor in 1.99 ms, found 4 plugins.
+Preloading 0 native plugins for Editor in 0.00 ms.
+Unloading 4110 Unused Serialized files (Serialized files now loaded: 0)
+Unloading 32 unused Assets / (0.7 MB). Loaded Objects now: 4707.
+Memory consumption went from 149.4 MB to 148.7 MB.
+Total: 3.284700 ms (FindLiveObjects: 0.199400 ms CreateObjectMapping: 0.128700 ms MarkObjects: 2.685800 ms  DeleteObjects: 0.270100 ms)
+
+Prepare: number of updated asset objects reloaded= 0
+AssetImportParameters requested are different than current active one (requested -> active):
+  custom:scripting/monoscript/fileName/PositionMatrixScriptableObject.cs: fdc372dca173ef6f3aa3ed6bf39c2e96 -> e2c19c7b28e0cd50ad9b446c38aeaa7e
+  custom:container-demuxer-ogg: 62fdf1f143b41e24485cea50d1cbac27 -> 
+  custom:scripting/monoscript/fileName/TestScript.cs: 0c61910dc050fde82669f46f6b7b1140 -> 158978d61a4e17d0d12f30900b9c7f13
+  custom:scripting/monoscript/fileName/ButtonController.cs: c4b30262122bdaca0518bba3c3567aff -> 49ed66e17e28474020ea64357a046f1c
+  custom:scripting/monoscript/fileName/IFloatingTextMgr.cs: 9ab390bcc19b463abd48df2ecf7d37ee -> 
+  custom:scripting/monoscript/fileName/PresentationGrouping.cs: e711835f6f8786d2150c799ccbc7209f -> 
+  custom:scripting/monoscript/fileName/Popup.cs: 85e2d95feffd188626ee36d14b9eb26f -> de61eb2630194d2418a7bff157748055
+  custom:video-codec-MediaFoundation-h265: 746d11721c4dcdbdad8f713fa42b33f4 -> 
+  custom:scripting/monoscript/fileName/BallAttributeScriptableObject.cs: 09e70190afc7543583aa661bb5425c02 -> 3f6e3f20497d278d0d7b6f05a6e3afcb
+  custom:scripting/monoscript/fileName/SoundController.cs: 5fe8d6b49c3a6a93a6e37ad3da5fe057 -> 336a9494f46a59e4c974300a82291fb6
+  custom:scripting/monoscript/fileName/FloatingTextPop.cs: 3e2526c467c31d25d3df190ef70f7bcb -> 
+  custom:video-decoder-ogg-theora: a1e56fd34408186e4bbccfd4996cb3dc -> 
+  custom:scripting/monoscript/fileName/PooledFloatingText.cs: c0b2f1950940f8ccce7eacca6376fa3d -> 
+  custom:scripting/monoscript/fileName/BallController.cs: 44441e984e22abd6eb3c44f80d41f4ff -> 8b2843f8e95c9276f203892e4a3e84a7
+  custom:framework-win-MediaFoundation: 216162199b28c13a410421893ffa2e32 -> 
+  custom:scripting/monoscript/fileName/FTPool.cs: 7fd6d6a37de6c171a36d785362885743 -> 
+  custom:scripting/monoscript/fileName/GlobalData.cs: 0eb171f35fb08f10333c21e65c9a3a7c -> c2806fd7cc1b64dffff10114dd643108
+  custom:scripting/monoscript/fileName/UiFactory.cs: 5939de2d16f4f45949d18bf9371cd887 -> 49fedce2fbac0dd2e54ed9dd57785948
+  custom:scripting/monoscript/fileName/SplashScreen.cs: 33e4914d90f266ce2cc76d6481156987 -> 96fe113cf5d138ef0ad1e0ba66115d39
+  custom:CustomObjectIndexerAttribute: 9a22284fe3817be447336de3de66b15e -> 
+  custom:container-demuxer-webm: 4f35f7cbe854078d1ac9338744f61a02 -> 
+  custom:scripting/monoscript/fileName/Easing.cs: 7a25df9f3484a2e832c4572b4d52a4e9 -> d30e87f9a3a92ec05e0b2aa30fc46c55
+  custom:scripting/monoscript/fileName/AudioPreferences.cs: a466af71204c4df4f4b1b2b47e7b7ee1 -> 
+  custom:scripting/monoscript/fileName/ProjectCleanup.cs: 8efe3db08320c30b802481c938261b04 -> 
+  custom:scripting/monoscript/fileName/Singleton.cs: d81fe1a86eaaaaa888ee50e17a01544a -> 8f6297df34271fdb1ce2d9607ec6261d
+  custom:container-muxer-webm: aa71ff27fc2769a1b78a27578f13a17b -> 
+  custom:scripting/monoscript/fileName/BallAttribute.cs: f2a65c1d593907ec0d501cebf26f521b -> 5a7167c1291bfd5bbc33e71c3570ad8e
+  custom:scripting/monoscript/fileName/FloatingTextMgr.cs: 7b2178e42aae4e1d81ae96a92834bba3 -> 
+  custom:video-decoder-webm-vp8: 9c59270c3fd7afecdb556c50c9e8de78 -> 
+  custom:scripting/monoscript/fileName/GameHud.cs: 3425fe8dffe1bb8406b33fd2bfd3786b -> 53aef5a1077f742b68463f952500fd83
+  custom:scripting/monoscript/fileName/ButtonMatrix.cs: 28c34cf2f0607e9e8446d09bf43c90c1 -> fda783f76986989ac855931a5be6b955
+  custom:scripting/monoscript/fileName/VolumeRow.cs: 4f6907e859762b98f0a327694cf76c04 -> 
+  custom:SearchIndexIgnoredProperties: e643bd26f0fe6173181afceb89e7c659 -> 
+  custom:AudioImporter_EditorPlatform: d09bf68614088b80899f8185d706f6e7 -> 
+  custom:scripting/monoscript/fileName/AudioContracts.cs: 81a9339dcfa7fb5970c386c0ccafc94e -> 
+  custom:scripting/monoscript/fileName/FTConfig.cs: e209c5ae615d60fba502b19a5081927e -> 
+  custom:scripting/monoscript/fileName/MySampleScriptableObject.cs: c6c6343c270e96a630396c28fda21692 -> 587ad8913570b9c415d9cc7434325919
+  custom:scripting/monoscript/fileName/PopupWindow.cs: 93aeddcc86880d4c7657ddd41d398a42 -> 
+  custom:scripting/monoscript/fileName/UiTheme.cs: 6487c054defb2f86312ab188eb24e219 -> 145d93398e0bf93375d4934c11147565
+  custom:scripting/monoscript/fileName/BallMatrix.cs: 53fd2151acbe4cc608e5a8430f89b5dc -> 85e110210a0a15de16d3a918c2bd0f96
+  custom:scripting/monoscript/fileName/FloatingTextFeedback.cs: 58edf262c2648a834f85c8c97b49559a -> 
+  custom:scripting/monoscript/fileName/SettingsPopup.cs: 1120fdae2f9f06452f04773872b8b354 -> 
+  custom:video-encoder-webm-vp8: eb34c28f22e8b96e1ab97ce403110664 -> 
+  custom:audio-decoder-ogg-vorbis: bf7c407c2cedff20999df2af8eb42d56 -> 
+  custom:scripting/monoscript/fileName/MusicPlayer.cs: 2b573acdd845b0c2648a8558aba89a0f -> 
+  custom:scripting/monoscript/fileName/PositionMatrix.cs: c0017a43a28cf4abf5de1a77669c77f2 -> 4b39ad641bcee33ab0e9686d3a79abe9
+  custom:scripting/monoscript/fileName/Matrix9x9.cs: ad529fd74d447b95b7d49667d90e1cf7 -> 28bf637388ed1c4c54d3572f30d86473
+  custom:audio-encoder-webm-vorbis: bf7c407c2cedff20999df2af8eb42d56 -> 
+  custom:scripting/monoscript/fileName/ButtonAttribute.cs: 9d4e91c7a6995bc09949281d06b44a8c -> 11a3525cf65944887210c2f88278d73f
+  custom:scripting/precompiled-assembly-types:Assembly-CSharp: bb93990f3c1e5115859cb839251217f7 -> 773a08ce9a2e7f3307c51c158cc21ecb
